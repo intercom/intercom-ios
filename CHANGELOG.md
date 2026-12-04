@@ -1,3 +1,17 @@
+## 19.14.0
+###### Release Date: 04-12-2026
+
+### 🚀 Enhancements
+* Intercom now sets up its appearance styling only when the Messenger is first shown, so apps that haven't opened Intercom no longer have this work added to every screen transition.
+
+### 🐛 Bug Fixes
+* Fixed an issue where calling `loginUser` for a different user without calling `logout` first could leave the new user unable to use the Messenger. Intercom now logs out the previous user automatically in this case.
+* Fixed an issue where a conversation opened directly (from code, a push notification or an in-app message) could not navigate to Messages, Help or Tickets. These options are now available in the conversation's ⋯ menu.
+* Fixed an issue where the realtime connection could keep reconnecting with an expired token in long-running apps, which could delay new messages.
+* Fixed an issue where a wrapped second line of text in the composer could be hidden when media was attached, at some text sizes.
+* Fixed an issue where special characters in Post button labels, such as `&`, could show as HTML codes like `&amp;`.
+* Fixed a crash that could occur when a conversation was loaded without an ID.
+
 ## 19.13.0
 ###### Release Date: 26-11-2026
 

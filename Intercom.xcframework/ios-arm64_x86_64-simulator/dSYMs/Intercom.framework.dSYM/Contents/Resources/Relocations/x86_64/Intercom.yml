@@ -47,11 +47,11 @@ relocations:
   - { offset: 0xBBCDC, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x2818, symSize: 0x131 }
   - { offset: 0xBBE20, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x2818, symSize: 0x131 }
   - { offset: 0xBC018, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x131, symBinAddr: 0x2949, symSize: 0x25 }
-  - { offset: 0xBC059, size: 0x8, addend: 0x0, symName: '___31+[Intercom setApiKey:forAppId:]_block_invoke.341', symObjAddr: 0x17B, symBinAddr: 0x296F, symSize: 0x24 }
+  - { offset: 0xBC059, size: 0x8, addend: 0x0, symName: '___31+[Intercom setApiKey:forAppId:]_block_invoke.343', symObjAddr: 0x17B, symBinAddr: 0x296F, symSize: 0x24 }
   - { offset: 0xBC0B0, size: 0x8, addend: 0x0, symName: '+[Intercom setUserHash:]', symObjAddr: 0x19F, symBinAddr: 0x2993, symSize: 0xF6 }
   - { offset: 0xBC197, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke', symObjAddr: 0x295, symBinAddr: 0x2A89, symSize: 0x9D }
   - { offset: 0xBC206, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x332, symBinAddr: 0x2B26, symSize: 0xF }
-  - { offset: 0xBC239, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke.353', symObjAddr: 0x350, symBinAddr: 0x2B38, symSize: 0x9D }
+  - { offset: 0xBC239, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke.355', symObjAddr: 0x350, symBinAddr: 0x2B38, symSize: 0x9D }
   - { offset: 0xBC2A8, size: 0x8, addend: 0x0, symName: '+[Intercom setUserJwt:]', symObjAddr: 0x3ED, symBinAddr: 0x2BD5, symSize: 0xF6 }
   - { offset: 0xBC38F, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke', symObjAddr: 0x4E3, symBinAddr: 0x2CCB, symSize: 0x9D }
   - { offset: 0xBC3FE, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke_2', symObjAddr: 0x580, symBinAddr: 0x2D68, symSize: 0x9D }
@@ -60,7 +60,7 @@ relocations:
   - { offset: 0xBC501, size: 0x8, addend: 0x0, symName: '+[Intercom setMessengerStyleId:]', symObjAddr: 0x663, symBinAddr: 0x2E4B, symSize: 0x19 }
   - { offset: 0xBC553, size: 0x8, addend: 0x0, symName: '+[Intercom setAuthTokens:success:failure:]', symObjAddr: 0x67C, symBinAddr: 0x2E64, symSize: 0x15D }
   - { offset: 0xBC6D3, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke', symObjAddr: 0x7D9, symBinAddr: 0x2FC1, symSize: 0x4A }
-  - { offset: 0xBC73A, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke.376', symObjAddr: 0x83A, symBinAddr: 0x300E, symSize: 0x4A }
+  - { offset: 0xBC73A, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke.378', symObjAddr: 0x83A, symBinAddr: 0x300E, symSize: 0x4A }
   - { offset: 0xBC82E, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom]', symObjAddr: 0x884, symBinAddr: 0x3058, symSize: 0x45 }
   - { offset: 0xBC898, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentIntercom]_block_invoke_2', symObjAddr: 0x8C9, symBinAddr: 0x309D, symSize: 0x19 }
   - { offset: 0xBC94C, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom:]', symObjAddr: 0x8E2, symBinAddr: 0x30B6, symSize: 0x8F }
@@ -73,7 +73,7 @@ relocations:
   - { offset: 0xBD0A8, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollectionsWithCompletion:]', symObjAddr: 0x110C, symBinAddr: 0x38E0, symSize: 0xAD }
   - { offset: 0xBD17B, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollectionsWithCompletion:]_block_invoke_2', symObjAddr: 0x11B9, symBinAddr: 0x398D, symSize: 0x20 }
   - { offset: 0xBD301, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollection:withCompletion:]', symObjAddr: 0x11D9, symBinAddr: 0x39AD, symSize: 0xE4 }
-  - { offset: 0xBD433, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollection:withCompletion:]_block_invoke.415', symObjAddr: 0x12ED, symBinAddr: 0x3A91, symSize: 0x24 }
+  - { offset: 0xBD433, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollection:withCompletion:]_block_invoke.417', symObjAddr: 0x12ED, symBinAddr: 0x3A91, symSize: 0x24 }
   - { offset: 0xBD50D, size: 0x8, addend: 0x0, symName: '+[Intercom searchHelpCenter:withCompletion:]', symObjAddr: 0x1311, symBinAddr: 0x3AB5, symSize: 0xE4 }
   - { offset: 0xBD63F, size: 0x8, addend: 0x0, symName: '___44+[Intercom searchHelpCenter:withCompletion:]_block_invoke_2', symObjAddr: 0x13F5, symBinAddr: 0x3B99, symSize: 0x24 }
   - { offset: 0xBD714, size: 0x8, addend: 0x0, symName: '+[Intercom setInAppMessagesVisible:]', symObjAddr: 0x1419, symBinAddr: 0x3BBD, symSize: 0x83 }
@@ -91,12 +91,12 @@ relocations:
   - { offset: 0xBDE3E, size: 0x8, addend: 0x0, symName: '+[Intercom unreadTicketCount]', symObjAddr: 0x1A93, symBinAddr: 0x4237, symSize: 0x19 }
   - { offset: 0xBDF47, size: 0x8, addend: 0x0, symName: '+[Intercom loginUnidentifiedUserWithSuccess:failure:]', symObjAddr: 0x1AAC, symBinAddr: 0x4250, symSize: 0xE4 }
   - { offset: 0xBE079, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40b, symObjAddr: 0x1B90, symBinAddr: 0x4334, symSize: 0x38 }
-  - { offset: 0xBE0A2, size: 0x8, addend: 0x0, symName: '___53+[Intercom loginUnidentifiedUserWithSuccess:failure:]_block_invoke.441', symObjAddr: 0x1BC8, symBinAddr: 0x436C, symSize: 0x24 }
+  - { offset: 0xBE0A2, size: 0x8, addend: 0x0, symName: '___53+[Intercom loginUnidentifiedUserWithSuccess:failure:]_block_invoke.443', symObjAddr: 0x1BC8, symBinAddr: 0x436C, symSize: 0x24 }
   - { offset: 0xBE218, size: 0x8, addend: 0x0, symName: '+[Intercom loginUserWithUserAttributes:success:failure:]', symObjAddr: 0x1BEC, symBinAddr: 0x4390, symSize: 0x2CE }
   - { offset: 0xBE536, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_2', symObjAddr: 0x1F50, symBinAddr: 0x46F4, symSize: 0x4A }
   - { offset: 0xBE59D, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48b, symObjAddr: 0x1EBA, symBinAddr: 0x465E, symSize: 0x42 }
   - { offset: 0xBE5D2, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1EFC, symBinAddr: 0x46A0, symSize: 0x2C }
-  - { offset: 0xBE615, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke.452', symObjAddr: 0x1F28, symBinAddr: 0x46CC, symSize: 0x28 }
+  - { offset: 0xBE615, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke.454', symObjAddr: 0x1F28, symBinAddr: 0x46CC, symSize: 0x28 }
   - { offset: 0xBE67C, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_3', symObjAddr: 0x1F9A, symBinAddr: 0x473E, symSize: 0x4A }
   - { offset: 0xBE759, size: 0x8, addend: 0x0, symName: '+[Intercom logout]', symObjAddr: 0x1FE4, symBinAddr: 0x4788, symSize: 0x45 }
   - { offset: 0xBE7C5, size: 0x8, addend: 0x0, symName: '___18+[Intercom logout]_block_invoke_2', symObjAddr: 0x2029, symBinAddr: 0x47CD, symSize: 0x19 }
