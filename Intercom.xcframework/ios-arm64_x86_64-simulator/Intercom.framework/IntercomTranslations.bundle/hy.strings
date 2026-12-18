@@ -190,6 +190,8 @@
 "more_actions" = "Լրացուցիչ գործողություններ";
 "multiple_articles" = "{total_articles} հոդված";
 "multiple_collections" = "{total_collection} հավաքածու";
+"multiselect_pick_limit" = "Կարող եք ընտրել մինչև {max} տարբերակ";
+"multiselect_selected_count" = "Ընտրված է {count}";
 "name_and_1_other" = "{name} և ևս 1 հոգի";
 "name_and_x_others" = "{name} և {count} ուրիշ";
 "navigation_back" = "Հետ";

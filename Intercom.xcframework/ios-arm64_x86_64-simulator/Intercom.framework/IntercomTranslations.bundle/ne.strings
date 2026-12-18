@@ -190,6 +190,8 @@
 "more_actions" = "थप कार्यहरू";
 "multiple_articles" = "{total_articles} लेखहरू";
 "multiple_collections" = "{total_collection} सङ्ग्रहहरू";
+"multiselect_pick_limit" = "तपाईं बढीमा {max} वटा विकल्प चयन गर्न सक्नुहुन्छ";
+"multiselect_selected_count" = "{count} वटा चयन गरियो";
 "name_and_1_other" = "{name} र अन्य १ जना";
 "name_and_x_others" = "{name} र {count} अन्य";
 "navigation_back" = "पछाडि";

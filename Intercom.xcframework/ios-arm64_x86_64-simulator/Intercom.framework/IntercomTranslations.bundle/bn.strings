@@ -190,6 +190,8 @@
 "more_actions" = "আরো পদক্ষেপ";
 "multiple_articles" = "{total_articles} টি নিবন্ধ";
 "multiple_collections" = "{total_collection} টি সংগ্রহ";
+"multiselect_pick_limit" = "সর্বোচ্চ {max}টি বিকল্প নির্বাচন করতে পারবেন";
+"multiselect_selected_count" = "{count} টি নির্বাচিত";
 "name_and_1_other" = "{name} এবং অন্য 1 জন";
 "name_and_x_others" = "{name} এবং অন্য {count} জন";
 "navigation_back" = "পিছনে";

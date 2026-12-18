@@ -190,6 +190,8 @@
 "more_actions" = "Več dejanj";
 "multiple_articles" = "{total_articles} člankov";
 "multiple_collections" = "{total_collection} zbirke";
+"multiselect_pick_limit" = "Izberete lahko največ toliko možnosti: {max}";
+"multiselect_selected_count" = "Št. izbranih: {count}";
 "name_and_1_other" = "{name} in še 1";
 "name_and_x_others" = "{name} in še {count} drugih";
 "navigation_back" = "Nazaj";

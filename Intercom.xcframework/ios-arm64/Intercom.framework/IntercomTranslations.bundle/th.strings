@@ -190,6 +190,8 @@
 "more_actions" = "การดําเนินการเพิ่มเติม";
 "multiple_articles" = "{total_articles} บทความ";
 "multiple_collections" = "{total_collection} คอลเลกชัน";
+"multiselect_pick_limit" = "สามารถเลือกได้สูงสุด {max} ตัวเลือก";
+"multiselect_selected_count" = "เลือกแล้ว {count} รายการ";
 "name_and_1_other" = "{name} และอีก 1 คน";
 "name_and_x_others" = "{name} และอีก {count} คน";
 "navigation_back" = "ย้อนกลับ";

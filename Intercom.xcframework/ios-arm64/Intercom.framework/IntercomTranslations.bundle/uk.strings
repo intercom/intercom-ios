@@ -190,6 +190,8 @@
 "more_actions" = "Ще дії";
 "multiple_articles" = "Статей: {total_articles}";
 "multiple_collections" = "{total_collection} колекцій(-її)";
+"multiselect_pick_limit" = "Можна вибрати до {max} варіантів";
+"multiselect_selected_count" = "Вибрано: {count}";
 "name_and_1_other" = "{name} і ще 1";
 "name_and_x_others" = "{name} і ще {count}";
 "navigation_back" = "Назад";

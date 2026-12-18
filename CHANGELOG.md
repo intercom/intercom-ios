@@ -1,3 +1,17 @@
+## 19.14.1
+###### Release Date: 18-12-2026
+
+### 🚀 Enhancements
+* Added a close button to Full in-app chats.
+
+### 🐛 Bug Fixes
+* Fixed an issue where the Messenger could become slow or freeze during long conversations, such as with Fin.
+* Fixed an issue where quick reply buttons may not appear on conversations with more than one message.
+* Fixed an issue where custom-scheme links tapped in the Messenger could be ignored in scene-based apps, such as React Native 0.88+ and Expo SDK 58+, when the app delegate doesn't handle the link.
+* Fixed an issue where presenting Help Center collections by ID could open the full Help Center instead of a collection nested inside another collection.
+* Fixed an issue where a new conversation could start the wrong workflow if the user was updated just before the composer opened.
+* Fixed an issue where a Messenger style ID could carry over to a different workspace after the app ID changed. The style ID is now cleared when the workspace changes.
+
 ## 19.14.0
 ###### Release Date: 04-12-2026
 

@@ -190,6 +190,8 @@
 "more_actions" = "Ďalšie akcie";
 "multiple_articles" = "Články: {total_articles}";
 "multiple_collections" = "Počet zbierok: {total_collection}";
+"multiselect_pick_limit" = "Môžete vybrať maximálne {max} možností";
+"multiselect_selected_count" = "Vybraté: {count}";
 "name_and_1_other" = "{name} a 1 ďalší";
 "name_and_x_others" = "{name} a ďalší {count}";
 "navigation_back" = "Späť";

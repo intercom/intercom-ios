@@ -190,6 +190,8 @@
 "more_actions" = "Meer acties";
 "multiple_articles" = "{total_articles} artikelen";
 "multiple_collections" = "{total_collection} collecties";
+"multiselect_pick_limit" = "U kunt maximaal {max} opties selecteren";
+"multiselect_selected_count" = "{count} geselecteerd";
 "name_and_1_other" = "{name} en nog een";
 "name_and_x_others" = "{name} en nog {count}";
 "navigation_back" = "Terug";

@@ -120,14 +120,16 @@ NS_ASSUME_NONNULL_BEGIN
 
 /**
  Sets which Messenger style your app shows.
- - Note: Call this when your app launches.
+
+ Call this before ``loginUserWithUserAttributes:success:failure:`` or ``loginUnidentifiedUserWithSuccess:failure:``.
 
  By default, the Messenger shows the style whose App ID matches your app's bundle ID, or your default style if
  none matches. Use this to choose a different style, for example when one app serves several brands. A style ID
  that doesn't match one of your mobile Messenger styles is ignored.
 
  The style ID is kept across app launches and when the user logs out. If you change it while a user is logged in,
- the new style is shown the next time the Messenger opens.
+ the new style is shown the next time the Messenger opens. The style ID is cleared when you call
+ ``setApiKey:forAppId:`` with a different workspace's App ID.
 
  - Parameters:
     - messengerStyleId: The ID of the Messenger style to show. Pass `nil` or an empty string to clear it.

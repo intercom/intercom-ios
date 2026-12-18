@@ -190,6 +190,8 @@
 "more_actions" = "Fler åtgärder";
 "multiple_articles" = "{total_articles} artiklar";
 "multiple_collections" = "{total_collection} samlingar";
+"multiselect_pick_limit" = "Du kan välja upp till {max} alternativ";
+"multiselect_selected_count" = "{count} valda";
 "name_and_1_other" = "{name} och 1 till";
 "name_and_x_others" = "{name} och {count} andra";
 "navigation_back" = "Tillbaka";

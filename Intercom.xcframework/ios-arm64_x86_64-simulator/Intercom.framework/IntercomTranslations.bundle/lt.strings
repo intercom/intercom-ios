@@ -190,6 +190,8 @@
 "more_actions" = "Daugiau veiksmų";
 "multiple_articles" = "{total_articles} straipsnių";
 "multiple_collections" = "{total_collection} kolekcijos";
+"multiselect_pick_limit" = "Galite pasirinkti iki {max} variantų";
+"multiselect_selected_count" = "Pasirinkta: {count}";
 "name_and_1_other" = "{name} ir dar 1";
 "name_and_x_others" = "{name} ir dar {count}";
 "navigation_back" = "Atgal";

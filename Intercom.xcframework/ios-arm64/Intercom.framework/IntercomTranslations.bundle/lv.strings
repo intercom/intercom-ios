@@ -190,6 +190,8 @@
 "more_actions" = "Vairāk darbību";
 "multiple_articles" = "{total_articles} raksti";
 "multiple_collections" = "{total_collection} kolekcijas";
+"multiselect_pick_limit" = "Varat atlasīt līdz {max} opcijām";
+"multiselect_selected_count" = "Atlasītas: {count}";
 "name_and_1_other" = "{name} un 1 cits";
 "name_and_x_others" = "{name} un {count} citi";
 "navigation_back" = "Atpakaļ";

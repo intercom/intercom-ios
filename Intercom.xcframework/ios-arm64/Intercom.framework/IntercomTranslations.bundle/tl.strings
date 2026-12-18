@@ -190,6 +190,8 @@
 "more_actions" = "Higit pang aksyon";
 "multiple_articles" = "{total_articles} (na) artikulo";
 "multiple_collections" = "{total_collection} (na) koleksyon";
+"multiselect_pick_limit" = "Puwede kang mag-select ng hanggang {max} (na) opsyon";
+"multiselect_selected_count" = "{count} ang na-select";
 "name_and_1_other" = "{name} at 1 pa";
 "name_and_x_others" = "{name} at {count} pa";
 "navigation_back" = "Bumalik";

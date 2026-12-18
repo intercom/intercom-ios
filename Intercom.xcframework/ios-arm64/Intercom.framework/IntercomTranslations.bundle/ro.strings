@@ -190,6 +190,8 @@
 "more_actions" = "Mai multe acțiuni";
 "multiple_articles" = "{total_articles} articole";
 "multiple_collections" = "{total_collection} colecții";
+"multiselect_pick_limit" = "Puteți selecta până la {max} opțiuni";
+"multiselect_selected_count" = "{count} selectate";
 "name_and_1_other" = "{name} și 1 altul";
 "name_and_x_others" = "{name} și alți {count}";
 "navigation_back" = "Înapoi";

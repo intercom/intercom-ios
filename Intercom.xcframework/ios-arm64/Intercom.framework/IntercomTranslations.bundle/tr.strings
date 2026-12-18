@@ -190,6 +190,8 @@
 "more_actions" = "Diğer işlemler";
 "multiple_articles" = "{total_articles} Makale";
 "multiple_collections" = "{total_collection} koleksiyon";
+"multiselect_pick_limit" = "En fazla {max} seçenek belirleyebilirsiniz";
+"multiselect_selected_count" = "{count} seçildi";
 "name_and_1_other" = "{name} ve 1 diğer";
 "name_and_x_others" = "{name} ve {count} diğer";
 "navigation_back" = "Geri";

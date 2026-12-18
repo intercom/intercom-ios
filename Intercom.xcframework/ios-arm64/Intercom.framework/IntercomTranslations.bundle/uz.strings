@@ -191,6 +191,8 @@ bilan suhbatlar";
 "more_actions" = "Qoʻshimcha funksiyalar";
 "multiple_articles" = "{total_articles} ta maqola";
 "multiple_collections" = "{total_collection} ta toʻplam";
+"multiselect_pick_limit" = "Koʻpi bilan {max} tagacha variantni tanlashingiz mumkin";
+"multiselect_selected_count" = "{count} ta tanlangan";
 "name_and_1_other" = "{name} va boshqa 1 kishi";
 "name_and_x_others" = "{name} va boshqa {count} kishi";
 "navigation_back" = "Orqaga";

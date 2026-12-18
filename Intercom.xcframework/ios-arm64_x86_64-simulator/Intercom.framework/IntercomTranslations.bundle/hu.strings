@@ -190,6 +190,8 @@
 "more_actions" = "További műveletek";
 "multiple_articles" = "{total_articles} cikk";
 "multiple_collections" = "{total_collection} gyűjtemény";
+"multiselect_pick_limit" = "Legfeljebb {max} lehetőséget választhat ki";
+"multiselect_selected_count" = "{count} kiválasztva";
 "name_and_1_other" = "{name} és további 1 felhasználó";
 "name_and_x_others" = "{name} és további {count} felhasználó";
 "navigation_back" = "Vissza";

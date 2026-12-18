@@ -190,6 +190,8 @@
 "more_actions" = "פעולות נוספות";
 "multiple_articles" = "{total_articles} מאמרים";
 "multiple_collections" = "{total_collection} collections";
+"multiselect_pick_limit" = "ניתן לבחור עד {max} אפשרויות";
+"multiselect_selected_count" = "בחרת {count}";
 "name_and_1_other" = "ואחד נוסף {name}";
 "name_and_x_others" = "נוספים {count} -ו {name}";
 "navigation_back" = "חזרה";

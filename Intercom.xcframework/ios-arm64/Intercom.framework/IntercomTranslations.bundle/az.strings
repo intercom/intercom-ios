@@ -190,6 +190,8 @@
 "more_actions" = "Digər fəaliyyətlər";
 "multiple_articles" = "{total_articles} məqalə";
 "multiple_collections" = "{total_collection} kolleksiya";
+"multiselect_pick_limit" = "{max}-dək seçim edə bilərsiniz";
+"multiselect_selected_count" = "{count} seçildi";
 "name_and_1_other" = "{name} və başqa 1";
 "name_and_x_others" = "{name} və {count} başqa";
 "navigation_back" = "Geriyə";

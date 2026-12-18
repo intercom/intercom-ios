@@ -190,6 +190,8 @@
 "more_actions" = "Xem thêm thao tác";
 "multiple_articles" = "{total_articles} Bài viết";
 "multiple_collections" = "{total_collection} bộ sưu tập";
+"multiselect_pick_limit" = "Có thể chọn tối đa {max} tùy chọn";
+"multiselect_selected_count" = "Đã chọn {count}";
 "name_and_1_other" = "{name} và 1 người khác";
 "name_and_x_others" = "{name} và {count} người khác";
 "navigation_back" = "Quay lại";
