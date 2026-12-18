@@ -190,6 +190,8 @@
 "more_actions" = "Hatua zaidi";
 "multiple_articles" = "makala {total_articles}";
 "multiple_collections" = "makusanyiko {total_collection}";
+"multiselect_pick_limit" = "Unaweza kuchagua hadi machaguo {max}";
+"multiselect_selected_count" = "{count} zimechaguliwa";
 "name_and_1_other" = "{name} na mwingine 1";
 "name_and_x_others" = "{name} na {count} wengine";
 "navigation_back" = "Nyuma";

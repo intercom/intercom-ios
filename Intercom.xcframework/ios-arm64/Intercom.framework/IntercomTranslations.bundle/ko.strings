@@ -190,6 +190,8 @@
 "more_actions" = "추가 작업";
 "multiple_articles" = "{total_articles}개 자료";
 "multiple_collections" = "{total_collection} collections";
+"multiselect_pick_limit" = "최대 {max}개의 옵션을 선택할 수 있습니다";
+"multiselect_selected_count" = "{count}개 선택됨";
 "name_and_1_other" = "{name}님 외 1명";
 "name_and_x_others" = "{name}님 외 {count}명";
 "navigation_back" = "뒤로 가기";

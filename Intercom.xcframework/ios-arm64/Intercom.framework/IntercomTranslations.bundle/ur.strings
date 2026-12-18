@@ -190,6 +190,8 @@
 "more_actions" = "مزید کارروائیاں";
 "multiple_articles" = "{total_articles} مضامین";
 "multiple_collections" = "{total_collection} مجموعے";
+"multiselect_pick_limit" = "{max} تک اختیارات منتخب کیے جا سکتے ہیں";
+"multiselect_selected_count" = "{count} منتخب شدہ";
 "name_and_1_other" = "{name} اور 1 دیگر";
 "name_and_x_others" = "{name} اور {count} دیگر";
 "navigation_back" = "واپس";

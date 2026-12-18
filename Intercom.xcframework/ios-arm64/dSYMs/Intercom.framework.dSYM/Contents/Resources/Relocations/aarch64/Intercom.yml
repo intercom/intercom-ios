@@ -2,236 +2,237 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/distiller/project/DerivedData/archive/Build/Intermediates.noindex/ArchiveIntermediates/IntercomSDK-Public/InstallationBuildProductsLocation/Library/Frameworks/Intercom.framework/Intercom'
 relocations:
-  - { offset: 0xBA8E3, size: 0x8, addend: 0x0, symName: '-[Article type]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x8 }
-  - { offset: 0xBAAB9, size: 0x8, addend: 0x0, symName: '-[Article type]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x8 }
-  - { offset: 0xBAAEC, size: 0x8, addend: 0x0, symName: '-[Article contentId]', symObjAddr: 0x8, symBinAddr: 0x4008, symSize: 0x4 }
-  - { offset: 0xBAB21, size: 0x8, addend: 0x0, symName: '-[Article articleId]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x10 }
-  - { offset: 0xBAB58, size: 0x8, addend: 0x0, symName: '-[Article setArticleId:]', symObjAddr: 0x1C, symBinAddr: 0x401C, symSize: 0xC }
-  - { offset: 0xBAB97, size: 0x8, addend: 0x0, symName: '-[Article .cxx_destruct]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0x14 }
-  - { offset: 0xBABCA, size: 0x8, addend: 0x0, symName: '-[Carousel type]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0x8 }
-  - { offset: 0xBABFD, size: 0x8, addend: 0x0, symName: '-[Carousel contentId]', symObjAddr: 0x44, symBinAddr: 0x4044, symSize: 0x4 }
-  - { offset: 0xBAC32, size: 0x8, addend: 0x0, symName: '-[Carousel carouselId]', symObjAddr: 0x48, symBinAddr: 0x4048, symSize: 0x10 }
-  - { offset: 0xBAC69, size: 0x8, addend: 0x0, symName: '-[Carousel setCarouselId:]', symObjAddr: 0x58, symBinAddr: 0x4058, symSize: 0xC }
-  - { offset: 0xBACA8, size: 0x8, addend: 0x0, symName: '-[Carousel .cxx_destruct]', symObjAddr: 0x64, symBinAddr: 0x4064, symSize: 0x14 }
-  - { offset: 0xBACDB, size: 0x8, addend: 0x0, symName: '-[Survey type]', symObjAddr: 0x78, symBinAddr: 0x4078, symSize: 0x8 }
-  - { offset: 0xBAD0E, size: 0x8, addend: 0x0, symName: '-[Survey contentId]', symObjAddr: 0x80, symBinAddr: 0x4080, symSize: 0x4 }
-  - { offset: 0xBAD43, size: 0x8, addend: 0x0, symName: '-[Survey surveyId]', symObjAddr: 0x84, symBinAddr: 0x4084, symSize: 0x10 }
-  - { offset: 0xBAD7A, size: 0x8, addend: 0x0, symName: '-[Survey setSurveyId:]', symObjAddr: 0x94, symBinAddr: 0x4094, symSize: 0xC }
-  - { offset: 0xBADB9, size: 0x8, addend: 0x0, symName: '-[Survey .cxx_destruct]', symObjAddr: 0xA0, symBinAddr: 0x40A0, symSize: 0x14 }
-  - { offset: 0xBADEC, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections type]', symObjAddr: 0xB4, symBinAddr: 0x40B4, symSize: 0x8 }
-  - { offset: 0xBAE1F, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections contentId]', symObjAddr: 0xBC, symBinAddr: 0x40BC, symSize: 0x4 }
-  - { offset: 0xBAE54, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections collectionIds]', symObjAddr: 0xC0, symBinAddr: 0x40C0, symSize: 0x10 }
-  - { offset: 0xBAE8B, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections setCollectionIds:]', symObjAddr: 0xD0, symBinAddr: 0x40D0, symSize: 0xC }
-  - { offset: 0xBAECA, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections .cxx_destruct]', symObjAddr: 0xDC, symBinAddr: 0x40DC, symSize: 0x14 }
-  - { offset: 0xBAEFD, size: 0x8, addend: 0x0, symName: '-[Conversation type]', symObjAddr: 0xF0, symBinAddr: 0x40F0, symSize: 0x8 }
-  - { offset: 0xBAF30, size: 0x8, addend: 0x0, symName: '-[Conversation contentId]', symObjAddr: 0xF8, symBinAddr: 0x40F8, symSize: 0x4 }
-  - { offset: 0xBAF65, size: 0x8, addend: 0x0, symName: '-[Conversation conversationId]', symObjAddr: 0xFC, symBinAddr: 0x40FC, symSize: 0x10 }
-  - { offset: 0xBAF9C, size: 0x8, addend: 0x0, symName: '-[Conversation setConversationId:]', symObjAddr: 0x10C, symBinAddr: 0x410C, symSize: 0xC }
-  - { offset: 0xBAFDB, size: 0x8, addend: 0x0, symName: '-[Conversation .cxx_destruct]', symObjAddr: 0x118, symBinAddr: 0x4118, symSize: 0x14 }
-  - { offset: 0xBB00E, size: 0x8, addend: 0x0, symName: '-[TicketContent type]', symObjAddr: 0x12C, symBinAddr: 0x412C, symSize: 0x8 }
-  - { offset: 0xBB041, size: 0x8, addend: 0x0, symName: '-[TicketContent contentId]', symObjAddr: 0x134, symBinAddr: 0x4134, symSize: 0x4 }
-  - { offset: 0xBB076, size: 0x8, addend: 0x0, symName: '-[TicketContent ticketId]', symObjAddr: 0x138, symBinAddr: 0x4138, symSize: 0x10 }
-  - { offset: 0xBB0AD, size: 0x8, addend: 0x0, symName: '-[TicketContent setTicketId:]', symObjAddr: 0x148, symBinAddr: 0x4148, symSize: 0xC }
-  - { offset: 0xBB0EC, size: 0x8, addend: 0x0, symName: '-[TicketContent .cxx_destruct]', symObjAddr: 0x154, symBinAddr: 0x4154, symSize: 0x14 }
-  - { offset: 0xBB11F, size: 0x8, addend: 0x0, symName: '+[IntercomContent articleWithId:]', symObjAddr: 0x168, symBinAddr: 0x4168, symSize: 0x4C }
-  - { offset: 0xBB172, size: 0x8, addend: 0x0, symName: '+[IntercomContent carouselWithId:]', symObjAddr: 0x1B4, symBinAddr: 0x41B4, symSize: 0x4C }
-  - { offset: 0xBB1C5, size: 0x8, addend: 0x0, symName: '+[IntercomContent surveyWithId:]', symObjAddr: 0x200, symBinAddr: 0x4200, symSize: 0x4C }
-  - { offset: 0xBB218, size: 0x8, addend: 0x0, symName: '+[IntercomContent helpCenterCollectionsWithIds:]', symObjAddr: 0x24C, symBinAddr: 0x424C, symSize: 0x4C }
-  - { offset: 0xBB26B, size: 0x8, addend: 0x0, symName: '+[IntercomContent conversationWithId:]', symObjAddr: 0x298, symBinAddr: 0x4298, symSize: 0x4C }
-  - { offset: 0xBB2BE, size: 0x8, addend: 0x0, symName: '+[IntercomContent ticketWithId:]', symObjAddr: 0x2E4, symBinAddr: 0x42E4, symSize: 0x4C }
-  - { offset: 0xBB311, size: 0x8, addend: 0x0, symName: '-[IntercomContent type]', symObjAddr: 0x330, symBinAddr: 0x4330, symSize: 0x8 }
-  - { offset: 0xBB348, size: 0x8, addend: 0x0, symName: '-[IntercomContent setType:]', symObjAddr: 0x338, symBinAddr: 0x4338, symSize: 0x8 }
-  - { offset: 0xBB385, size: 0x8, addend: 0x0, symName: '-[IntercomContent contentId]', symObjAddr: 0x340, symBinAddr: 0x4340, symSize: 0x8 }
-  - { offset: 0xBB3BC, size: 0x8, addend: 0x0, symName: '-[IntercomContent setContentId:]', symObjAddr: 0x348, symBinAddr: 0x4348, symSize: 0xC }
-  - { offset: 0xBB3FD, size: 0x8, addend: 0x0, symName: '-[IntercomContent .cxx_destruct]', symObjAddr: 0x354, symBinAddr: 0x4354, symSize: 0xC }
-  - { offset: 0xBB4C5, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x4360, symSize: 0x120 }
-  - { offset: 0xBB609, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x4360, symSize: 0x120 }
-  - { offset: 0xBB713, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x120, symBinAddr: 0x4480, symSize: 0x28 }
-  - { offset: 0xBB73C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x148, symBinAddr: 0x44A8, symSize: 0x28 }
-  - { offset: 0xBB75B, size: 0x8, addend: 0x0, symName: '___31+[Intercom setApiKey:forAppId:]_block_invoke.337', symObjAddr: 0x170, symBinAddr: 0x44D0, symSize: 0x14 }
-  - { offset: 0xBB7A6, size: 0x8, addend: 0x0, symName: '+[Intercom setUserHash:]', symObjAddr: 0x184, symBinAddr: 0x44E4, symSize: 0xEC }
-  - { offset: 0xBB823, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke', symObjAddr: 0x270, symBinAddr: 0x45D0, symSize: 0x9C }
-  - { offset: 0xBB85E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x30C, symBinAddr: 0x466C, symSize: 0x8 }
-  - { offset: 0xBB885, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x314, symBinAddr: 0x4674, symSize: 0x8 }
-  - { offset: 0xBB8A4, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke.345', symObjAddr: 0x31C, symBinAddr: 0x467C, symSize: 0x9C }
-  - { offset: 0xBB8DF, size: 0x8, addend: 0x0, symName: '+[Intercom setUserJwt:]', symObjAddr: 0x3B8, symBinAddr: 0x4718, symSize: 0xEC }
-  - { offset: 0xBB95C, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke', symObjAddr: 0x4A4, symBinAddr: 0x4804, symSize: 0x9C }
-  - { offset: 0xBB997, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke_2', symObjAddr: 0x540, symBinAddr: 0x48A0, symSize: 0x9C }
-  - { offset: 0xBB9D2, size: 0x8, addend: 0x0, symName: '+[Intercom setUserJwtProvider:]', symObjAddr: 0x5DC, symBinAddr: 0x493C, symSize: 0x2C }
-  - { offset: 0xBBA1F, size: 0x8, addend: 0x0, symName: '+[Intercom removeUserJwtProvider]', symObjAddr: 0x608, symBinAddr: 0x4968, symSize: 0xC }
-  - { offset: 0xBBA4E, size: 0x8, addend: 0x0, symName: '+[Intercom setMessengerStyleId:]', symObjAddr: 0x614, symBinAddr: 0x4974, symSize: 0xC }
-  - { offset: 0xBBA8B, size: 0x8, addend: 0x0, symName: '+[Intercom setAuthTokens:success:failure:]', symObjAddr: 0x620, symBinAddr: 0x4980, symSize: 0x140 }
-  - { offset: 0xBBB28, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke', symObjAddr: 0x760, symBinAddr: 0x4AC0, symSize: 0x58 }
-  - { offset: 0xBBB7E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x7B8, symBinAddr: 0x4B18, symSize: 0x10 }
-  - { offset: 0xBBBA7, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke.356', symObjAddr: 0x7C8, symBinAddr: 0x4B28, symSize: 0x58 }
-  - { offset: 0xBBC8A, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom]', symObjAddr: 0x820, symBinAddr: 0x4B80, symSize: 0x40 }
-  - { offset: 0xBBCDC, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentIntercom]_block_invoke_2', symObjAddr: 0x860, symBinAddr: 0x4BC0, symSize: 0xC }
-  - { offset: 0xBBD03, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom:]', symObjAddr: 0x86C, symBinAddr: 0x4BCC, symSize: 0xA8 }
-  - { offset: 0xBBD6E, size: 0x8, addend: 0x0, symName: '___28+[Intercom presentIntercom:]_block_invoke', symObjAddr: 0x914, symBinAddr: 0x4C74, symSize: 0x5C }
-  - { offset: 0xBBDA9, size: 0x8, addend: 0x0, symName: '___28+[Intercom presentIntercom:]_block_invoke_2', symObjAddr: 0x970, symBinAddr: 0x4CD0, symSize: 0x5C }
-  - { offset: 0xBBE5A, size: 0x8, addend: 0x0, symName: '+[Intercom presentMessageComposer:]', symObjAddr: 0x9CC, symBinAddr: 0x4D2C, symSize: 0xA8 }
-  - { offset: 0xBBEC4, size: 0x8, addend: 0x0, symName: '___35+[Intercom presentMessageComposer:]_block_invoke_2', symObjAddr: 0xA74, symBinAddr: 0x4DD4, symSize: 0x14 }
-  - { offset: 0xBBEFF, size: 0x8, addend: 0x0, symName: '+[Intercom presentContent:]', symObjAddr: 0xA88, symBinAddr: 0x4DE8, symSize: 0xC8 }
-  - { offset: 0xBBF6A, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentContent:]_block_invoke', symObjAddr: 0xB50, symBinAddr: 0x4EB0, symSize: 0x2F8 }
-  - { offset: 0xBBFA5, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentContent:]_block_invoke_2', symObjAddr: 0xE48, symBinAddr: 0x51A8, symSize: 0x2F8 }
-  - { offset: 0xBC0CC, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollectionsWithCompletion:]', symObjAddr: 0x1140, symBinAddr: 0x54A0, symSize: 0xA8 }
-  - { offset: 0xBC136, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollectionsWithCompletion:]_block_invoke_2', symObjAddr: 0x11E8, symBinAddr: 0x5548, symSize: 0x14 }
-  - { offset: 0xBC2B0, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollection:withCompletion:]', symObjAddr: 0x11FC, symBinAddr: 0x555C, symSize: 0xD8 }
-  - { offset: 0xBC32A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x12D4, symBinAddr: 0x5634, symSize: 0x34 }
-  - { offset: 0xBC353, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollection:withCompletion:]_block_invoke.361', symObjAddr: 0x1308, symBinAddr: 0x5668, symSize: 0x14 }
-  - { offset: 0xBC421, size: 0x8, addend: 0x0, symName: '+[Intercom searchHelpCenter:withCompletion:]', symObjAddr: 0x131C, symBinAddr: 0x567C, symSize: 0xD8 }
-  - { offset: 0xBC49B, size: 0x8, addend: 0x0, symName: '___44+[Intercom searchHelpCenter:withCompletion:]_block_invoke_2', symObjAddr: 0x13F4, symBinAddr: 0x5754, symSize: 0x14 }
-  - { offset: 0xBC564, size: 0x8, addend: 0x0, symName: '+[Intercom setInAppMessagesVisible:]', symObjAddr: 0x1408, symBinAddr: 0x5768, symSize: 0x90 }
-  - { offset: 0xBC5CE, size: 0x8, addend: 0x0, symName: '___36+[Intercom setInAppMessagesVisible:]_block_invoke_2', symObjAddr: 0x1498, symBinAddr: 0x57F8, symSize: 0x14 }
-  - { offset: 0xBC609, size: 0x8, addend: 0x0, symName: '+[Intercom suppressProactiveContent:]', symObjAddr: 0x14AC, symBinAddr: 0x580C, symSize: 0xC8 }
-  - { offset: 0xBC674, size: 0x8, addend: 0x0, symName: '___37+[Intercom suppressProactiveContent:]_block_invoke', symObjAddr: 0x1574, symBinAddr: 0x58D4, symSize: 0x13C }
-  - { offset: 0xBC6F5, size: 0x8, addend: 0x0, symName: '___37+[Intercom suppressProactiveContent:]_block_invoke_2', symObjAddr: 0x16B0, symBinAddr: 0x5A10, symSize: 0x13C }
-  - { offset: 0xBC7ED, size: 0x8, addend: 0x0, symName: '+[Intercom setLauncherVisible:]', symObjAddr: 0x17EC, symBinAddr: 0x5B4C, symSize: 0x90 }
-  - { offset: 0xBC857, size: 0x8, addend: 0x0, symName: '___31+[Intercom setLauncherVisible:]_block_invoke_2', symObjAddr: 0x187C, symBinAddr: 0x5BDC, symSize: 0x14 }
-  - { offset: 0xBC8FB, size: 0x8, addend: 0x0, symName: '+[Intercom hideIntercom]', symObjAddr: 0x1890, symBinAddr: 0x5BF0, symSize: 0x40 }
-  - { offset: 0xBC94D, size: 0x8, addend: 0x0, symName: '___24+[Intercom hideIntercom]_block_invoke_2', symObjAddr: 0x18D0, symBinAddr: 0x5C30, symSize: 0xC }
-  - { offset: 0xBC9F2, size: 0x8, addend: 0x0, symName: '+[Intercom setBottomPadding:]', symObjAddr: 0x18DC, symBinAddr: 0x5C3C, symSize: 0x90 }
-  - { offset: 0xBCA5C, size: 0x8, addend: 0x0, symName: '___29+[Intercom setBottomPadding:]_block_invoke_2', symObjAddr: 0x196C, symBinAddr: 0x5CCC, symSize: 0x14 }
-  - { offset: 0xBCA97, size: 0x8, addend: 0x0, symName: '+[Intercom unreadConversationCount]', symObjAddr: 0x1980, symBinAddr: 0x5CE0, symSize: 0xC }
-  - { offset: 0xBCACA, size: 0x8, addend: 0x0, symName: '+[Intercom unreadTicketCount]', symObjAddr: 0x198C, symBinAddr: 0x5CEC, symSize: 0xC }
-  - { offset: 0xBCBC7, size: 0x8, addend: 0x0, symName: '+[Intercom loginUnidentifiedUserWithSuccess:failure:]', symObjAddr: 0x1998, symBinAddr: 0x5CF8, symSize: 0xD8 }
-  - { offset: 0xBCC41, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40b, symObjAddr: 0x1A70, symBinAddr: 0x5DD0, symSize: 0x3C }
-  - { offset: 0xBCC6A, size: 0x8, addend: 0x0, symName: '___53+[Intercom loginUnidentifiedUserWithSuccess:failure:]_block_invoke.365', symObjAddr: 0x1AAC, symBinAddr: 0x5E0C, symSize: 0x14 }
-  - { offset: 0xBCDD4, size: 0x8, addend: 0x0, symName: '+[Intercom loginUserWithUserAttributes:success:failure:]', symObjAddr: 0x1AC0, symBinAddr: 0x5E20, symSize: 0x27C }
-  - { offset: 0xBCEAD, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_2', symObjAddr: 0x1DC8, symBinAddr: 0x6128, symSize: 0x58 }
-  - { offset: 0xBCF03, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48b, symObjAddr: 0x1D3C, symBinAddr: 0x609C, symSize: 0x44 }
-  - { offset: 0xBCF2C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1D80, symBinAddr: 0x60E0, symSize: 0x30 }
-  - { offset: 0xBCF4B, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke.366', symObjAddr: 0x1DB0, symBinAddr: 0x6110, symSize: 0x18 }
-  - { offset: 0xBCFA6, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_3', symObjAddr: 0x1E20, symBinAddr: 0x6180, symSize: 0x58 }
-  - { offset: 0xBD072, size: 0x8, addend: 0x0, symName: '+[Intercom logout]', symObjAddr: 0x1E78, symBinAddr: 0x61D8, symSize: 0x40 }
-  - { offset: 0xBD0C6, size: 0x8, addend: 0x0, symName: '___18+[Intercom logout]_block_invoke_2', symObjAddr: 0x1EB8, symBinAddr: 0x6218, symSize: 0xC }
-  - { offset: 0xBD0EF, size: 0x8, addend: 0x0, symName: '+[Intercom isUserLoggedIn]', symObjAddr: 0x1EC4, symBinAddr: 0x6224, symSize: 0xC }
-  - { offset: 0xBD123, size: 0x8, addend: 0x0, symName: '+[Intercom fetchLoggedInUserAttributes]', symObjAddr: 0x1ED0, symBinAddr: 0x6230, symSize: 0xC }
-  - { offset: 0xBD1FA, size: 0x8, addend: 0x0, symName: '+[Intercom updateUser:success:failure:]', symObjAddr: 0x1EDC, symBinAddr: 0x623C, symSize: 0x2A4 }
-  - { offset: 0xBD315, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke', symObjAddr: 0x2180, symBinAddr: 0x64E0, symSize: 0x58 }
-  - { offset: 0xBD36E, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_5', symObjAddr: 0x2248, symBinAddr: 0x65A8, symSize: 0x58 }
-  - { offset: 0xBD3C7, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_2', symObjAddr: 0x21D8, symBinAddr: 0x6538, symSize: 0x58 }
-  - { offset: 0xBD420, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_4', symObjAddr: 0x2230, symBinAddr: 0x6590, symSize: 0x18 }
-  - { offset: 0xBD480, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_6', symObjAddr: 0x22A0, symBinAddr: 0x6600, symSize: 0x58 }
-  - { offset: 0xBD55E, size: 0x8, addend: 0x0, symName: '+[Intercom logEventWithName:]', symObjAddr: 0x22F8, symBinAddr: 0x6658, symSize: 0xD0 }
-  - { offset: 0xBD5DD, size: 0x8, addend: 0x0, symName: '___29+[Intercom logEventWithName:]_block_invoke_2', symObjAddr: 0x23C8, symBinAddr: 0x6728, symSize: 0x18 }
-  - { offset: 0xBD734, size: 0x8, addend: 0x0, symName: '+[Intercom logEventWithName:metaData:]', symObjAddr: 0x23E0, symBinAddr: 0x6740, symSize: 0x1AC }
-  - { offset: 0xBD7FE, size: 0x8, addend: 0x0, symName: '___38+[Intercom logEventWithName:metaData:]_block_invoke_2', symObjAddr: 0x258C, symBinAddr: 0x68EC, symSize: 0x14 }
-  - { offset: 0xBD84D, size: 0x8, addend: 0x0, symName: '___38+[Intercom logEventWithName:metaData:]_block_invoke_4', symObjAddr: 0x25A0, symBinAddr: 0x6900, symSize: 0x18 }
-  - { offset: 0xBD88B, size: 0x8, addend: 0x0, symName: '+[Intercom setDeviceToken:failure:]', symObjAddr: 0x25B8, symBinAddr: 0x6918, symSize: 0xC }
-  - { offset: 0xBD8D9, size: 0x8, addend: 0x0, symName: '+[Intercom setDeviceToken:success:failure:]', symObjAddr: 0x25C4, symBinAddr: 0x6924, symSize: 0xC }
-  - { offset: 0xBD936, size: 0x8, addend: 0x0, symName: '+[Intercom isIntercomPushNotification:]', symObjAddr: 0x25D0, symBinAddr: 0x6930, symSize: 0xC }
-  - { offset: 0xBD9FE, size: 0x8, addend: 0x0, symName: '+[Intercom handleIntercomPushNotification:]', symObjAddr: 0x25DC, symBinAddr: 0x693C, symSize: 0xC8 }
-  - { offset: 0xBDA79, size: 0x8, addend: 0x0, symName: '___43+[Intercom handleIntercomPushNotification:]_block_invoke_2', symObjAddr: 0x26A4, symBinAddr: 0x6A04, symSize: 0x14 }
-  - { offset: 0xBDB97, size: 0x8, addend: 0x0, symName: '+[Intercom handleIntercomRichPushNotificationContent:withContentHandler:]', symObjAddr: 0x26B8, symBinAddr: 0x6A18, symSize: 0x150 }
-  - { offset: 0xBDC4C, size: 0x8, addend: 0x0, symName: '___73+[Intercom handleIntercomRichPushNotificationContent:withContentHandler:]_block_invoke_2', symObjAddr: 0x2808, symBinAddr: 0x6B68, symSize: 0x14 }
-  - { offset: 0xBDC9B, size: 0x8, addend: 0x0, symName: '+[Intercom enableLogging]', symObjAddr: 0x281C, symBinAddr: 0x6B7C, symSize: 0xC }
-  - { offset: 0xBDD41, size: 0x8, addend: 0x0, symName: '+[Intercom setNeedsStatusBarAppearanceUpdate]', symObjAddr: 0x2828, symBinAddr: 0x6B88, symSize: 0x40 }
-  - { offset: 0xBDD95, size: 0x8, addend: 0x0, symName: '___45+[Intercom setNeedsStatusBarAppearanceUpdate]_block_invoke_2', symObjAddr: 0x2868, symBinAddr: 0x6BC8, symSize: 0xC }
-  - { offset: 0xBDE4E, size: 0x8, addend: 0x0, symName: '+[Intercom setThemeOverride:]', symObjAddr: 0x2874, symBinAddr: 0x6BD4, symSize: 0x90 }
-  - { offset: 0xBDEBB, size: 0x8, addend: 0x0, symName: '___29+[Intercom setThemeOverride:]_block_invoke_2', symObjAddr: 0x2904, symBinAddr: 0x6C64, symSize: 0x14 }
-  - { offset: 0xBDFA7, size: 0x8, addend: 0x0, symName: '+[Intercom setLocationPermissionProvider:]', symObjAddr: 0x2918, symBinAddr: 0x6C78, symSize: 0xA8 }
-  - { offset: 0xBE014, size: 0x8, addend: 0x0, symName: '___42+[Intercom setLocationPermissionProvider:]_block_invoke_2', symObjAddr: 0x29C0, symBinAddr: 0x6D20, symSize: 0x14 }
-  - { offset: 0xBE052, size: 0x8, addend: 0x0, symName: '+[Intercom validateAuthTokens:]', symObjAddr: 0x29D4, symBinAddr: 0x6D34, symSize: 0x8C }
-  - { offset: 0xBE0AC, size: 0x8, addend: 0x0, symName: '+[Intercom dictionaryByRemovingInvalidEntries:]', symObjAddr: 0x2A60, symBinAddr: 0x6DC0, symSize: 0xBC }
-  - { offset: 0xBE106, size: 0x8, addend: 0x0, symName: '___47+[Intercom dictionaryByRemovingInvalidEntries:]_block_invoke', symObjAddr: 0x2B1C, symBinAddr: 0x6E7C, symSize: 0x84 }
-  - { offset: 0xBE1B5, size: 0x8, addend: 0x0, symName: '+[Intercom validateParameterIsStringAndNotEmpty:]', symObjAddr: 0x2BA0, symBinAddr: 0x6F00, symSize: 0xA8 }
-  - { offset: 0xBE1FA, size: 0x8, addend: 0x0, symName: '+[Intercom validateParameterIsDictionaryAndNotEmpty:]', symObjAddr: 0x2C48, symBinAddr: 0x6FA8, symSize: 0x64 }
-  - { offset: 0xBE23F, size: 0x8, addend: 0x0, symName: '+[Intercom validateApiKey:]', symObjAddr: 0x2CAC, symBinAddr: 0x700C, symSize: 0x78 }
-  - { offset: 0xBE284, size: 0x8, addend: 0x0, symName: '+[Intercom setCordovaVersion:]', symObjAddr: 0x2D24, symBinAddr: 0x7084, symSize: 0x10 }
-  - { offset: 0xBE2C3, size: 0x8, addend: 0x0, symName: '+[Intercom setReactNativeVersion:]', symObjAddr: 0x2D34, symBinAddr: 0x7094, symSize: 0x10 }
-  - { offset: 0xBE302, size: 0x8, addend: 0x0, symName: '+[Intercom setFlutterVersion:]', symObjAddr: 0x2D44, symBinAddr: 0x70A4, symSize: 0x10 }
-  - { offset: 0xBE341, size: 0x8, addend: 0x0, symName: '+[Intercom setUnityVersion:]', symObjAddr: 0x2D54, symBinAddr: 0x70B4, symSize: 0x10 }
-  - { offset: 0xBF868, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE14presentContentyyAbAE0C0OFZ', symObjAddr: 0x0, symBinAddr: 0x70C4, symSize: 0x54 }
-  - { offset: 0xBF99B, size: 0x8, addend: 0x0, symName: '_$sIeg_IeyB_TR', symObjAddr: 0x2F4, symBinAddr: 0x73B8, symSize: 0x2C }
-  - { offset: 0xBF9B3, size: 0x8, addend: 0x0, symName: '_$ss5Error_pIegg_So7NSErrorCIeyBy_TR', symObjAddr: 0x320, symBinAddr: 0x73E4, symSize: 0x4C }
-  - { offset: 0xBF9CB, size: 0x8, addend: 0x0, symName: '_$sSSSgIegg_Iegg_So8NSStringCSgIeyBy_IeyBy_TR', symObjAddr: 0x718, symBinAddr: 0x77DC, symSize: 0x70 }
-  - { offset: 0xBF9E3, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringCSgIeyBy_SSSgIegg_TR', symObjAddr: 0x788, symBinAddr: 0x784C, symSize: 0x44 }
-  - { offset: 0xBF9FB, size: 0x8, addend: 0x0, symName: '_$sSo30ICMHelpCenterCollectionContentCSgs5Error_pSgIeghgg_ACSo7NSErrorCSgIeyBhyy_TR', symObjAddr: 0x1188, symBinAddr: 0x824C, symSize: 0x78 }
-  - { offset: 0xBFA29, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5', symObjAddr: 0x19B8, symBinAddr: 0x8A7C, symSize: 0x64 }
-  - { offset: 0xBFA48, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TQ0_', symObjAddr: 0x1A1C, symBinAddr: 0x8AE0, symSize: 0x40 }
-  - { offset: 0xBFA67, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSS_Tgq5', symObjAddr: 0x1A5C, symBinAddr: 0x8B20, symSize: 0x64 }
-  - { offset: 0xBFA8A, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSS_Tgq5', symObjAddr: 0x1AC0, symBinAddr: 0x8B84, symSize: 0xAC }
-  - { offset: 0xBFACC, size: 0x8, addend: 0x0, symName: '_$ss15ContiguousArrayV16_createNewBuffer14bufferIsUnique15minimumCapacity13growForAppendySb_SiSbtFSo8NSNumberC_Tg5', symObjAddr: 0x1B6C, symBinAddr: 0x8C30, symSize: 0x1C }
-  - { offset: 0xBFB31, size: 0x8, addend: 0x0, symName: '_$ss22_ContiguousArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSo8NSNumberC_Tg5', symObjAddr: 0x1B88, symBinAddr: 0x8C4C, symSize: 0x134 }
-  - { offset: 0xBFC28, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo8NSNumberC_Ttg5', symObjAddr: 0x1CBC, symBinAddr: 0x8D80, symSize: 0x6C }
-  - { offset: 0xBFC55, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1E4C, symBinAddr: 0x8F10, symSize: 0x14 }
-  - { offset: 0xBFC69, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x1E60, symBinAddr: 0x8F24, symSize: 0x8 }
-  - { offset: 0xBFC7D, size: 0x8, addend: 0x0, symName: '_$ss6ResultOyyts5Error_pGIegg_SgWOy', symObjAddr: 0x1E68, symBinAddr: 0x8F2C, symSize: 0x10 }
-  - { offset: 0xBFC91, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_TA', symObjAddr: 0x1E78, symBinAddr: 0x8F3C, symSize: 0x8 }
-  - { offset: 0xBFCB0, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_SaySo0nO10CollectionCG_TG5TA', symObjAddr: 0x1F08, symBinAddr: 0x8FCC, symSize: 0x24 }
-  - { offset: 0xBFCE4, size: 0x8, addend: 0x0, symName: '_$sSaySo23ICMHelpCenterCollectionCGSgs5Error_pSgIegng_AdFIeggg_TRTA', symObjAddr: 0x1F2C, symBinAddr: 0x8FF0, symSize: 0x30 }
-  - { offset: 0xBFD18, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_So0nO17CollectionContentC_TG5TA', symObjAddr: 0x1F5C, symBinAddr: 0x9020, symSize: 0xC }
-  - { offset: 0xBFD4C, size: 0x8, addend: 0x0, symName: '_$ss6ResultOySaySo026ICMHelpCenterArticleSearchA0CGSC0bC9DataErrorLeVGIegg_AHIegn_TRTA', symObjAddr: 0x1F68, symBinAddr: 0x902C, symSize: 0x2C }
-  - { offset: 0xBFD75, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.100, symObjAddr: 0x1F94, symBinAddr: 0x9058, symSize: 0x24 }
-  - { offset: 0xBFD89, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOWOy', symObjAddr: 0x1FE0, symBinAddr: 0x9080, symSize: 0x1C }
-  - { offset: 0xBFD9D, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwxx', symObjAddr: 0x1FFC, symBinAddr: 0x909C, symSize: 0x10 }
-  - { offset: 0xBFDB1, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOWOe', symObjAddr: 0x200C, symBinAddr: 0x90AC, symSize: 0x1C }
-  - { offset: 0xBFDC5, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwca', symObjAddr: 0x2070, symBinAddr: 0x9110, symSize: 0x54 }
-  - { offset: 0xBFDD9, size: 0x8, addend: 0x0, symName: ___swift_memcpy17_8, symObjAddr: 0x20C4, symBinAddr: 0x9164, symSize: 0x14 }
-  - { offset: 0xBFDED, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwta', symObjAddr: 0x20D8, symBinAddr: 0x9178, symSize: 0x44 }
-  - { offset: 0xBFE01, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwet', symObjAddr: 0x211C, symBinAddr: 0x91BC, symSize: 0x48 }
-  - { offset: 0xBFE15, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwst', symObjAddr: 0x2164, symBinAddr: 0x9204, symSize: 0x44 }
-  - { offset: 0xBFE29, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwug', symObjAddr: 0x21A8, symBinAddr: 0x9248, symSize: 0x8 }
-  - { offset: 0xBFE3D, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwup', symObjAddr: 0x21B0, symBinAddr: 0x9250, symSize: 0x4 }
-  - { offset: 0xBFE51, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwui', symObjAddr: 0x21B4, symBinAddr: 0x9254, symSize: 0x8 }
-  - { offset: 0xBFE65, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOMa', symObjAddr: 0x21BC, symBinAddr: 0x925C, symSize: 0x10 }
-  - { offset: 0xBFE79, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSQWb', symObjAddr: 0x21E0, symBinAddr: 0x9280, symSize: 0x2C }
-  - { offset: 0xBFE8D, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAC06CustomH0PWb', symObjAddr: 0x2278, symBinAddr: 0x9318, symSize: 0x2C }
-  - { offset: 0xBFEA1, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAC021_ObjectiveCBridgeableD0PWb', symObjAddr: 0x22A4, symBinAddr: 0x9344, symSize: 0x2C }
-  - { offset: 0xBFEB5, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCSHWb', symObjAddr: 0x22D0, symBinAddr: 0x9370, symSize: 0x2C }
-  - { offset: 0xBFEC9, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_AC01_dI8ProtocolPWT', symObjAddr: 0x22FC, symBinAddr: 0x939C, symSize: 0x2C }
-  - { offset: 0xBFEDD, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_SYWT', symObjAddr: 0x2380, symBinAddr: 0x9420, symSize: 0x2C }
-  - { offset: 0xBFEF1, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_8RawValueSYs17FixedWidthIntegerPWT', symObjAddr: 0x23AC, symBinAddr: 0x944C, symSize: 0x4 }
-  - { offset: 0xBFF05, size: 0x8, addend: 0x0, symName: '_$sS2is17FixedWidthIntegersWl', symObjAddr: 0x23B0, symBinAddr: 0x9450, symSize: 0x40 }
-  - { offset: 0xBFF19, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorV10Foundation01_D12CodeProtocolSCSQWb', symObjAddr: 0x23F0, symBinAddr: 0x9490, symSize: 0x2C }
-  - { offset: 0xBFF2D, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorV10Foundation01_D12CodeProtocolSC01_D4TypeAcDP_AC21_BridgedStoredNSErrorPWT', symObjAddr: 0x241C, symBinAddr: 0x94BC, symSize: 0x2C }
-  - { offset: 0xBFF57, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_ypTt0gq5Tf4g_n', symObjAddr: 0x2448, symBinAddr: 0x94E8, symSize: 0x104 }
-  - { offset: 0xBFFC1, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0x2560, symBinAddr: 0x9600, symSize: 0x50 }
-  - { offset: 0xBFFD5, size: 0x8, addend: 0x0, symName: '_$sypWOc', symObjAddr: 0x25B0, symBinAddr: 0x9650, symSize: 0x3C }
-  - { offset: 0xBFFE9, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.110, symObjAddr: 0x262C, symBinAddr: 0x96CC, symSize: 0x34 }
-  - { offset: 0xBFFFD, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TA', symObjAddr: 0x2660, symBinAddr: 0x9700, symSize: 0x8C }
-  - { offset: 0xC0011, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TATQ0_', symObjAddr: 0x26EC, symBinAddr: 0x978C, symSize: 0x3C }
-  - { offset: 0xC0025, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA', symObjAddr: 0x2728, symBinAddr: 0x97C8, symSize: 0x70 }
-  - { offset: 0xC0039, size: 0x8, addend: 0x0, symName: '_$sScPSgWOh', symObjAddr: 0x27D4, symBinAddr: 0x9838, symSize: 0x48 }
-  - { offset: 0xC004D, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.120, symObjAddr: 0x281C, symBinAddr: 0x9880, symSize: 0x24 }
-  - { offset: 0xC0061, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringCSgIeyBy_SSSgIegg_TRTA', symObjAddr: 0x2840, symBinAddr: 0x98A4, symSize: 0x8 }
-  - { offset: 0xC0255, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSQSCSQ2eeoiySbx_xtFZTW', symObjAddr: 0x19A4, symBinAddr: 0x8A68, symSize: 0x14 }
-  - { offset: 0xC03AE, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE24suppressProactiveContentyySaySo0acD4TypeVGFZ', symObjAddr: 0x54, symBinAddr: 0x7118, symSize: 0x12C }
-  - { offset: 0xC06D0, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE21loginUnidentifiedUser10completionyys6ResultOyyts5Error_pGcSg_tFZ', symObjAddr: 0x180, symBinAddr: 0x7244, symSize: 0x174 }
-  - { offset: 0xC0740, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE9loginUser4with10completionySo17ICMUserAttributesC_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0x36C, symBinAddr: 0x7430, symSize: 0x184 }
-  - { offset: 0xC07C0, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE10updateUser4with10completionySo17ICMUserAttributesC_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0x4F0, symBinAddr: 0x75B4, symSize: 0x184 }
-  - { offset: 0xC084C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryyyySSSgccFZ', symObjAddr: 0x674, symBinAddr: 0x7738, symSize: 0xA4 }
-  - { offset: 0xC0889, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZ', symObjAddr: 0x7CC, symBinAddr: 0x7890, symSize: 0xC4 }
-  - { offset: 0xC08B9, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_', symObjAddr: 0x890, symBinAddr: 0x7954, symSize: 0x20C }
-  - { offset: 0xC0901, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_', symObjAddr: 0xA9C, symBinAddr: 0x7B60, symSize: 0x80 }
-  - { offset: 0xC0934, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TQ0_', symObjAddr: 0xB1C, symBinAddr: 0x7BE0, symSize: 0x84 }
-  - { offset: 0xC0978, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TY1_', symObjAddr: 0xBA0, symBinAddr: 0x7C64, symSize: 0x54 }
-  - { offset: 0xC0A10, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE13setAuthTokens_10completionySDyS2SG_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0xBF4, symBinAddr: 0x7CB8, symSize: 0x1A4 }
-  - { offset: 0xC0B78, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE14setDeviceToken_10completiony10Foundation4DataV_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0xD98, symBinAddr: 0x7E5C, symSize: 0x198 }
-  - { offset: 0xC0C34, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE26fetchHelpCenterCollections10completionyys6ResultOySaySo07ICMHelpD10CollectionCGSC0hD9DataErrorLeVGc_tFZ', symObjAddr: 0xF30, symBinAddr: 0x7FF4, symSize: 0x10C }
-  - { offset: 0xC0CC1, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE25fetchHelpCenterCollection_10completionySS_ys6ResultOySo07ICMHelpdE7ContentCSC0hD9DataErrorLeVGctFZ', symObjAddr: 0x1050, symBinAddr: 0x8114, symSize: 0x138 }
-  - { offset: 0xC0D5E, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE16searchHelpCenter_10completionySS_ys6ResultOySaySo07ICMHelpd13ArticleSearchF0CGSC0gD9DataErrorLeVGctFZ', symObjAddr: 0x1200, symBinAddr: 0x82C4, symSize: 0x138 }
-  - { offset: 0xC0DC6, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_So0nO17CollectionContentC_Tg5', symObjAddr: 0x13D8, symBinAddr: 0x849C, symSize: 0x158 }
-  - { offset: 0xC0E4C, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAcDP03_nsD0So0H0CvgTW', symObjAddr: 0x1698, symBinAddr: 0x875C, symSize: 0x8 }
-  - { offset: 0xC0E6B, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAcDP03_nsD0xSo0H0C_tcfCTW', symObjAddr: 0x16A0, symBinAddr: 0x8764, symSize: 0x8 }
-  - { offset: 0xC0E7F, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP7_domainSSvgTW', symObjAddr: 0x16A8, symBinAddr: 0x876C, symSize: 0x40 }
-  - { offset: 0xC0E93, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP5_codeSivgTW', symObjAddr: 0x16E8, symBinAddr: 0x87AC, symSize: 0x40 }
-  - { offset: 0xC0EA7, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP9_userInfoyXlSgvgTW', symObjAddr: 0x1728, symBinAddr: 0x87EC, symSize: 0x4 }
-  - { offset: 0xC0EBB, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP19_getEmbeddedNSErroryXlSgyFTW', symObjAddr: 0x172C, symBinAddr: 0x87F0, symSize: 0x40 }
-  - { offset: 0xC0EE1, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP11errorDomainSSvgZTW', symObjAddr: 0x176C, symBinAddr: 0x8830, symSize: 0x10 }
-  - { offset: 0xC0EF9, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP11errorDomainSSvgZTW', symObjAddr: 0x176C, symBinAddr: 0x8830, symSize: 0x10 }
-  - { offset: 0xC0F0A, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP9errorCodeSivgTW', symObjAddr: 0x177C, symBinAddr: 0x8840, symSize: 0x40 }
-  - { offset: 0xC0F1E, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP13errorUserInfoSDySSypGvgTW', symObjAddr: 0x17BC, symBinAddr: 0x8880, symSize: 0x40 }
-  - { offset: 0xC0F32, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation021_ObjectiveCBridgeableD0SCAcDP15_bridgedNSErrorxSgSo0I0Ch_tcfCTW', symObjAddr: 0x17FC, symBinAddr: 0x88C0, symSize: 0x68 }
-  - { offset: 0xC0F4D, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH9hashValueSivgTW', symObjAddr: 0x1864, symBinAddr: 0x8928, symSize: 0x20 }
-  - { offset: 0xC0F76, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH4hash4intoys6HasherVz_tFTW', symObjAddr: 0x1884, symBinAddr: 0x8948, symSize: 0x50 }
-  - { offset: 0xC0F91, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0x18D4, symBinAddr: 0x8998, symSize: 0x5C }
-  - { offset: 0xC0FC5, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSYSCSY8rawValuexSg03RawF0Qz_tcfCTW', symObjAddr: 0x1930, symBinAddr: 0x89F4, symSize: 0x10 }
-  - { offset: 0xC0FD9, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSYSCSY8rawValue03RawF0QzvgTW', symObjAddr: 0x1940, symBinAddr: 0x8A04, symSize: 0xC }
-  - { offset: 0xC0FED, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSQSCSQ2eeoiySbx_xtFZTW', symObjAddr: 0x194C, symBinAddr: 0x8A10, symSize: 0x58 }
-  - { offset: 0xC102F, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE03getA7Content33_A0CA738D2728B62EAC2FEB756751BB9CLL4fromSo0aC0CAbAE0C0O_tFZTf4nd_n', symObjAddr: 0x1D28, symBinAddr: 0x8DEC, symSize: 0x118 }
-  - { offset: 0xC12AB, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCfD', symObjAddr: 0x0, symBinAddr: 0x9984, symSize: 0x10 }
-  - { offset: 0xC12ED, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCMa', symObjAddr: 0x10, symBinAddr: 0x9994, symSize: 0x20 }
-  - { offset: 0xC130D, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCfD', symObjAddr: 0x0, symBinAddr: 0x9984, symSize: 0x10 }
+  - { offset: 0xBAB24, size: 0x8, addend: 0x0, symName: '-[Article type]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x8 }
+  - { offset: 0xBACFA, size: 0x8, addend: 0x0, symName: '-[Article type]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x8 }
+  - { offset: 0xBAD2D, size: 0x8, addend: 0x0, symName: '-[Article contentId]', symObjAddr: 0x8, symBinAddr: 0x4008, symSize: 0x4 }
+  - { offset: 0xBAD62, size: 0x8, addend: 0x0, symName: '-[Article articleId]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x10 }
+  - { offset: 0xBAD99, size: 0x8, addend: 0x0, symName: '-[Article setArticleId:]', symObjAddr: 0x1C, symBinAddr: 0x401C, symSize: 0xC }
+  - { offset: 0xBADD8, size: 0x8, addend: 0x0, symName: '-[Article .cxx_destruct]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0x14 }
+  - { offset: 0xBAE0B, size: 0x8, addend: 0x0, symName: '-[Carousel type]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0x8 }
+  - { offset: 0xBAE3E, size: 0x8, addend: 0x0, symName: '-[Carousel contentId]', symObjAddr: 0x44, symBinAddr: 0x4044, symSize: 0x4 }
+  - { offset: 0xBAE73, size: 0x8, addend: 0x0, symName: '-[Carousel carouselId]', symObjAddr: 0x48, symBinAddr: 0x4048, symSize: 0x10 }
+  - { offset: 0xBAEAA, size: 0x8, addend: 0x0, symName: '-[Carousel setCarouselId:]', symObjAddr: 0x58, symBinAddr: 0x4058, symSize: 0xC }
+  - { offset: 0xBAEE9, size: 0x8, addend: 0x0, symName: '-[Carousel .cxx_destruct]', symObjAddr: 0x64, symBinAddr: 0x4064, symSize: 0x14 }
+  - { offset: 0xBAF1C, size: 0x8, addend: 0x0, symName: '-[Survey type]', symObjAddr: 0x78, symBinAddr: 0x4078, symSize: 0x8 }
+  - { offset: 0xBAF4F, size: 0x8, addend: 0x0, symName: '-[Survey contentId]', symObjAddr: 0x80, symBinAddr: 0x4080, symSize: 0x4 }
+  - { offset: 0xBAF84, size: 0x8, addend: 0x0, symName: '-[Survey surveyId]', symObjAddr: 0x84, symBinAddr: 0x4084, symSize: 0x10 }
+  - { offset: 0xBAFBB, size: 0x8, addend: 0x0, symName: '-[Survey setSurveyId:]', symObjAddr: 0x94, symBinAddr: 0x4094, symSize: 0xC }
+  - { offset: 0xBAFFA, size: 0x8, addend: 0x0, symName: '-[Survey .cxx_destruct]', symObjAddr: 0xA0, symBinAddr: 0x40A0, symSize: 0x14 }
+  - { offset: 0xBB02D, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections type]', symObjAddr: 0xB4, symBinAddr: 0x40B4, symSize: 0x8 }
+  - { offset: 0xBB060, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections contentId]', symObjAddr: 0xBC, symBinAddr: 0x40BC, symSize: 0x4 }
+  - { offset: 0xBB095, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections collectionIds]', symObjAddr: 0xC0, symBinAddr: 0x40C0, symSize: 0x10 }
+  - { offset: 0xBB0CC, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections setCollectionIds:]', symObjAddr: 0xD0, symBinAddr: 0x40D0, symSize: 0xC }
+  - { offset: 0xBB10B, size: 0x8, addend: 0x0, symName: '-[HelpCenterCollections .cxx_destruct]', symObjAddr: 0xDC, symBinAddr: 0x40DC, symSize: 0x14 }
+  - { offset: 0xBB13E, size: 0x8, addend: 0x0, symName: '-[Conversation type]', symObjAddr: 0xF0, symBinAddr: 0x40F0, symSize: 0x8 }
+  - { offset: 0xBB171, size: 0x8, addend: 0x0, symName: '-[Conversation contentId]', symObjAddr: 0xF8, symBinAddr: 0x40F8, symSize: 0x4 }
+  - { offset: 0xBB1A6, size: 0x8, addend: 0x0, symName: '-[Conversation conversationId]', symObjAddr: 0xFC, symBinAddr: 0x40FC, symSize: 0x10 }
+  - { offset: 0xBB1DD, size: 0x8, addend: 0x0, symName: '-[Conversation setConversationId:]', symObjAddr: 0x10C, symBinAddr: 0x410C, symSize: 0xC }
+  - { offset: 0xBB21C, size: 0x8, addend: 0x0, symName: '-[Conversation .cxx_destruct]', symObjAddr: 0x118, symBinAddr: 0x4118, symSize: 0x14 }
+  - { offset: 0xBB24F, size: 0x8, addend: 0x0, symName: '-[TicketContent type]', symObjAddr: 0x12C, symBinAddr: 0x412C, symSize: 0x8 }
+  - { offset: 0xBB282, size: 0x8, addend: 0x0, symName: '-[TicketContent contentId]', symObjAddr: 0x134, symBinAddr: 0x4134, symSize: 0x4 }
+  - { offset: 0xBB2B7, size: 0x8, addend: 0x0, symName: '-[TicketContent ticketId]', symObjAddr: 0x138, symBinAddr: 0x4138, symSize: 0x10 }
+  - { offset: 0xBB2EE, size: 0x8, addend: 0x0, symName: '-[TicketContent setTicketId:]', symObjAddr: 0x148, symBinAddr: 0x4148, symSize: 0xC }
+  - { offset: 0xBB32D, size: 0x8, addend: 0x0, symName: '-[TicketContent .cxx_destruct]', symObjAddr: 0x154, symBinAddr: 0x4154, symSize: 0x14 }
+  - { offset: 0xBB360, size: 0x8, addend: 0x0, symName: '+[IntercomContent articleWithId:]', symObjAddr: 0x168, symBinAddr: 0x4168, symSize: 0x4C }
+  - { offset: 0xBB3B3, size: 0x8, addend: 0x0, symName: '+[IntercomContent carouselWithId:]', symObjAddr: 0x1B4, symBinAddr: 0x41B4, symSize: 0x4C }
+  - { offset: 0xBB406, size: 0x8, addend: 0x0, symName: '+[IntercomContent surveyWithId:]', symObjAddr: 0x200, symBinAddr: 0x4200, symSize: 0x4C }
+  - { offset: 0xBB459, size: 0x8, addend: 0x0, symName: '+[IntercomContent helpCenterCollectionsWithIds:]', symObjAddr: 0x24C, symBinAddr: 0x424C, symSize: 0x4C }
+  - { offset: 0xBB4AC, size: 0x8, addend: 0x0, symName: '+[IntercomContent conversationWithId:]', symObjAddr: 0x298, symBinAddr: 0x4298, symSize: 0x4C }
+  - { offset: 0xBB4FF, size: 0x8, addend: 0x0, symName: '+[IntercomContent ticketWithId:]', symObjAddr: 0x2E4, symBinAddr: 0x42E4, symSize: 0x4C }
+  - { offset: 0xBB552, size: 0x8, addend: 0x0, symName: '-[IntercomContent type]', symObjAddr: 0x330, symBinAddr: 0x4330, symSize: 0x8 }
+  - { offset: 0xBB589, size: 0x8, addend: 0x0, symName: '-[IntercomContent setType:]', symObjAddr: 0x338, symBinAddr: 0x4338, symSize: 0x8 }
+  - { offset: 0xBB5C6, size: 0x8, addend: 0x0, symName: '-[IntercomContent contentId]', symObjAddr: 0x340, symBinAddr: 0x4340, symSize: 0x8 }
+  - { offset: 0xBB5FD, size: 0x8, addend: 0x0, symName: '-[IntercomContent setContentId:]', symObjAddr: 0x348, symBinAddr: 0x4348, symSize: 0xC }
+  - { offset: 0xBB63E, size: 0x8, addend: 0x0, symName: '-[IntercomContent .cxx_destruct]', symObjAddr: 0x354, symBinAddr: 0x4354, symSize: 0xC }
+  - { offset: 0xBB706, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x4360, symSize: 0x120 }
+  - { offset: 0xBB84A, size: 0x8, addend: 0x0, symName: '+[Intercom setApiKey:forAppId:]', symObjAddr: 0x0, symBinAddr: 0x4360, symSize: 0x120 }
+  - { offset: 0xBB954, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x120, symBinAddr: 0x4480, symSize: 0x28 }
+  - { offset: 0xBB97D, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x148, symBinAddr: 0x44A8, symSize: 0x28 }
+  - { offset: 0xBB99C, size: 0x8, addend: 0x0, symName: '___31+[Intercom setApiKey:forAppId:]_block_invoke.337', symObjAddr: 0x170, symBinAddr: 0x44D0, symSize: 0x14 }
+  - { offset: 0xBB9E7, size: 0x8, addend: 0x0, symName: '+[Intercom setUserHash:]', symObjAddr: 0x184, symBinAddr: 0x44E4, symSize: 0xEC }
+  - { offset: 0xBBA64, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke', symObjAddr: 0x270, symBinAddr: 0x45D0, symSize: 0x9C }
+  - { offset: 0xBBA9F, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x30C, symBinAddr: 0x466C, symSize: 0x8 }
+  - { offset: 0xBBAC6, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x314, symBinAddr: 0x4674, symSize: 0x8 }
+  - { offset: 0xBBAE5, size: 0x8, addend: 0x0, symName: '___24+[Intercom setUserHash:]_block_invoke.345', symObjAddr: 0x31C, symBinAddr: 0x467C, symSize: 0x9C }
+  - { offset: 0xBBB20, size: 0x8, addend: 0x0, symName: '+[Intercom setUserJwt:]', symObjAddr: 0x3B8, symBinAddr: 0x4718, symSize: 0xEC }
+  - { offset: 0xBBB9D, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke', symObjAddr: 0x4A4, symBinAddr: 0x4804, symSize: 0x9C }
+  - { offset: 0xBBBD8, size: 0x8, addend: 0x0, symName: '___23+[Intercom setUserJwt:]_block_invoke_2', symObjAddr: 0x540, symBinAddr: 0x48A0, symSize: 0x9C }
+  - { offset: 0xBBC13, size: 0x8, addend: 0x0, symName: '+[Intercom setUserJwtProvider:]', symObjAddr: 0x5DC, symBinAddr: 0x493C, symSize: 0x2C }
+  - { offset: 0xBBC60, size: 0x8, addend: 0x0, symName: '+[Intercom removeUserJwtProvider]', symObjAddr: 0x608, symBinAddr: 0x4968, symSize: 0xC }
+  - { offset: 0xBBD05, size: 0x8, addend: 0x0, symName: '+[Intercom setMessengerStyleId:]', symObjAddr: 0x614, symBinAddr: 0x4974, symSize: 0xA8 }
+  - { offset: 0xBBD6F, size: 0x8, addend: 0x0, symName: '___32+[Intercom setMessengerStyleId:]_block_invoke_2', symObjAddr: 0x6BC, symBinAddr: 0x4A1C, symSize: 0x14 }
+  - { offset: 0xBBDAA, size: 0x8, addend: 0x0, symName: '+[Intercom setAuthTokens:success:failure:]', symObjAddr: 0x6D0, symBinAddr: 0x4A30, symSize: 0x140 }
+  - { offset: 0xBBE47, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke', symObjAddr: 0x810, symBinAddr: 0x4B70, symSize: 0x58 }
+  - { offset: 0xBBE9D, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x868, symBinAddr: 0x4BC8, symSize: 0x10 }
+  - { offset: 0xBBEC6, size: 0x8, addend: 0x0, symName: '___42+[Intercom setAuthTokens:success:failure:]_block_invoke.356', symObjAddr: 0x878, symBinAddr: 0x4BD8, symSize: 0x58 }
+  - { offset: 0xBBFA9, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom]', symObjAddr: 0x8D0, symBinAddr: 0x4C30, symSize: 0x40 }
+  - { offset: 0xBBFFB, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentIntercom]_block_invoke_2', symObjAddr: 0x910, symBinAddr: 0x4C70, symSize: 0xC }
+  - { offset: 0xBC022, size: 0x8, addend: 0x0, symName: '+[Intercom presentIntercom:]', symObjAddr: 0x91C, symBinAddr: 0x4C7C, symSize: 0xA8 }
+  - { offset: 0xBC08D, size: 0x8, addend: 0x0, symName: '___28+[Intercom presentIntercom:]_block_invoke', symObjAddr: 0x9C4, symBinAddr: 0x4D24, symSize: 0x5C }
+  - { offset: 0xBC0C8, size: 0x8, addend: 0x0, symName: '___28+[Intercom presentIntercom:]_block_invoke_2', symObjAddr: 0xA20, symBinAddr: 0x4D80, symSize: 0x5C }
+  - { offset: 0xBC179, size: 0x8, addend: 0x0, symName: '+[Intercom presentMessageComposer:]', symObjAddr: 0xA7C, symBinAddr: 0x4DDC, symSize: 0xA8 }
+  - { offset: 0xBC1E3, size: 0x8, addend: 0x0, symName: '___35+[Intercom presentMessageComposer:]_block_invoke_2', symObjAddr: 0xB24, symBinAddr: 0x4E84, symSize: 0x14 }
+  - { offset: 0xBC21E, size: 0x8, addend: 0x0, symName: '+[Intercom presentContent:]', symObjAddr: 0xB38, symBinAddr: 0x4E98, symSize: 0xC8 }
+  - { offset: 0xBC289, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentContent:]_block_invoke', symObjAddr: 0xC00, symBinAddr: 0x4F60, symSize: 0x2F8 }
+  - { offset: 0xBC2C4, size: 0x8, addend: 0x0, symName: '___27+[Intercom presentContent:]_block_invoke_2', symObjAddr: 0xEF8, symBinAddr: 0x5258, symSize: 0x2F8 }
+  - { offset: 0xBC3EB, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollectionsWithCompletion:]', symObjAddr: 0x11F0, symBinAddr: 0x5550, symSize: 0xA8 }
+  - { offset: 0xBC455, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollectionsWithCompletion:]_block_invoke_2', symObjAddr: 0x1298, symBinAddr: 0x55F8, symSize: 0x14 }
+  - { offset: 0xBC5CF, size: 0x8, addend: 0x0, symName: '+[Intercom fetchHelpCenterCollection:withCompletion:]', symObjAddr: 0x12AC, symBinAddr: 0x560C, symSize: 0xD8 }
+  - { offset: 0xBC649, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x1384, symBinAddr: 0x56E4, symSize: 0x34 }
+  - { offset: 0xBC672, size: 0x8, addend: 0x0, symName: '___53+[Intercom fetchHelpCenterCollection:withCompletion:]_block_invoke.361', symObjAddr: 0x13B8, symBinAddr: 0x5718, symSize: 0x14 }
+  - { offset: 0xBC740, size: 0x8, addend: 0x0, symName: '+[Intercom searchHelpCenter:withCompletion:]', symObjAddr: 0x13CC, symBinAddr: 0x572C, symSize: 0xD8 }
+  - { offset: 0xBC7BA, size: 0x8, addend: 0x0, symName: '___44+[Intercom searchHelpCenter:withCompletion:]_block_invoke_2', symObjAddr: 0x14A4, symBinAddr: 0x5804, symSize: 0x14 }
+  - { offset: 0xBC883, size: 0x8, addend: 0x0, symName: '+[Intercom setInAppMessagesVisible:]', symObjAddr: 0x14B8, symBinAddr: 0x5818, symSize: 0x90 }
+  - { offset: 0xBC8ED, size: 0x8, addend: 0x0, symName: '___36+[Intercom setInAppMessagesVisible:]_block_invoke_2', symObjAddr: 0x1548, symBinAddr: 0x58A8, symSize: 0x14 }
+  - { offset: 0xBC928, size: 0x8, addend: 0x0, symName: '+[Intercom suppressProactiveContent:]', symObjAddr: 0x155C, symBinAddr: 0x58BC, symSize: 0xC8 }
+  - { offset: 0xBC993, size: 0x8, addend: 0x0, symName: '___37+[Intercom suppressProactiveContent:]_block_invoke', symObjAddr: 0x1624, symBinAddr: 0x5984, symSize: 0x13C }
+  - { offset: 0xBCA14, size: 0x8, addend: 0x0, symName: '___37+[Intercom suppressProactiveContent:]_block_invoke_2', symObjAddr: 0x1760, symBinAddr: 0x5AC0, symSize: 0x13C }
+  - { offset: 0xBCB0C, size: 0x8, addend: 0x0, symName: '+[Intercom setLauncherVisible:]', symObjAddr: 0x189C, symBinAddr: 0x5BFC, symSize: 0x90 }
+  - { offset: 0xBCB76, size: 0x8, addend: 0x0, symName: '___31+[Intercom setLauncherVisible:]_block_invoke_2', symObjAddr: 0x192C, symBinAddr: 0x5C8C, symSize: 0x14 }
+  - { offset: 0xBCC1A, size: 0x8, addend: 0x0, symName: '+[Intercom hideIntercom]', symObjAddr: 0x1940, symBinAddr: 0x5CA0, symSize: 0x40 }
+  - { offset: 0xBCC6C, size: 0x8, addend: 0x0, symName: '___24+[Intercom hideIntercom]_block_invoke_2', symObjAddr: 0x1980, symBinAddr: 0x5CE0, symSize: 0xC }
+  - { offset: 0xBCD11, size: 0x8, addend: 0x0, symName: '+[Intercom setBottomPadding:]', symObjAddr: 0x198C, symBinAddr: 0x5CEC, symSize: 0x90 }
+  - { offset: 0xBCD7B, size: 0x8, addend: 0x0, symName: '___29+[Intercom setBottomPadding:]_block_invoke_2', symObjAddr: 0x1A1C, symBinAddr: 0x5D7C, symSize: 0x14 }
+  - { offset: 0xBCDB6, size: 0x8, addend: 0x0, symName: '+[Intercom unreadConversationCount]', symObjAddr: 0x1A30, symBinAddr: 0x5D90, symSize: 0xC }
+  - { offset: 0xBCDE9, size: 0x8, addend: 0x0, symName: '+[Intercom unreadTicketCount]', symObjAddr: 0x1A3C, symBinAddr: 0x5D9C, symSize: 0xC }
+  - { offset: 0xBCEE6, size: 0x8, addend: 0x0, symName: '+[Intercom loginUnidentifiedUserWithSuccess:failure:]', symObjAddr: 0x1A48, symBinAddr: 0x5DA8, symSize: 0xD8 }
+  - { offset: 0xBCF60, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40b, symObjAddr: 0x1B20, symBinAddr: 0x5E80, symSize: 0x3C }
+  - { offset: 0xBCF89, size: 0x8, addend: 0x0, symName: '___53+[Intercom loginUnidentifiedUserWithSuccess:failure:]_block_invoke.365', symObjAddr: 0x1B5C, symBinAddr: 0x5EBC, symSize: 0x14 }
+  - { offset: 0xBD0F3, size: 0x8, addend: 0x0, symName: '+[Intercom loginUserWithUserAttributes:success:failure:]', symObjAddr: 0x1B70, symBinAddr: 0x5ED0, symSize: 0x27C }
+  - { offset: 0xBD1CC, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_2', symObjAddr: 0x1E78, symBinAddr: 0x61D8, symSize: 0x58 }
+  - { offset: 0xBD222, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48b, symObjAddr: 0x1DEC, symBinAddr: 0x614C, symSize: 0x44 }
+  - { offset: 0xBD24B, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1E30, symBinAddr: 0x6190, symSize: 0x30 }
+  - { offset: 0xBD26A, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke.366', symObjAddr: 0x1E60, symBinAddr: 0x61C0, symSize: 0x18 }
+  - { offset: 0xBD2C5, size: 0x8, addend: 0x0, symName: '___56+[Intercom loginUserWithUserAttributes:success:failure:]_block_invoke_3', symObjAddr: 0x1ED0, symBinAddr: 0x6230, symSize: 0x58 }
+  - { offset: 0xBD391, size: 0x8, addend: 0x0, symName: '+[Intercom logout]', symObjAddr: 0x1F28, symBinAddr: 0x6288, symSize: 0x40 }
+  - { offset: 0xBD3E5, size: 0x8, addend: 0x0, symName: '___18+[Intercom logout]_block_invoke_2', symObjAddr: 0x1F68, symBinAddr: 0x62C8, symSize: 0xC }
+  - { offset: 0xBD40E, size: 0x8, addend: 0x0, symName: '+[Intercom isUserLoggedIn]', symObjAddr: 0x1F74, symBinAddr: 0x62D4, symSize: 0xC }
+  - { offset: 0xBD442, size: 0x8, addend: 0x0, symName: '+[Intercom fetchLoggedInUserAttributes]', symObjAddr: 0x1F80, symBinAddr: 0x62E0, symSize: 0xC }
+  - { offset: 0xBD519, size: 0x8, addend: 0x0, symName: '+[Intercom updateUser:success:failure:]', symObjAddr: 0x1F8C, symBinAddr: 0x62EC, symSize: 0x2A4 }
+  - { offset: 0xBD634, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke', symObjAddr: 0x2230, symBinAddr: 0x6590, symSize: 0x58 }
+  - { offset: 0xBD68D, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_5', symObjAddr: 0x22F8, symBinAddr: 0x6658, symSize: 0x58 }
+  - { offset: 0xBD6E6, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_2', symObjAddr: 0x2288, symBinAddr: 0x65E8, symSize: 0x58 }
+  - { offset: 0xBD73F, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_4', symObjAddr: 0x22E0, symBinAddr: 0x6640, symSize: 0x18 }
+  - { offset: 0xBD79F, size: 0x8, addend: 0x0, symName: '___39+[Intercom updateUser:success:failure:]_block_invoke_6', symObjAddr: 0x2350, symBinAddr: 0x66B0, symSize: 0x58 }
+  - { offset: 0xBD87D, size: 0x8, addend: 0x0, symName: '+[Intercom logEventWithName:]', symObjAddr: 0x23A8, symBinAddr: 0x6708, symSize: 0xD0 }
+  - { offset: 0xBD8FC, size: 0x8, addend: 0x0, symName: '___29+[Intercom logEventWithName:]_block_invoke_2', symObjAddr: 0x2478, symBinAddr: 0x67D8, symSize: 0x18 }
+  - { offset: 0xBDA53, size: 0x8, addend: 0x0, symName: '+[Intercom logEventWithName:metaData:]', symObjAddr: 0x2490, symBinAddr: 0x67F0, symSize: 0x1AC }
+  - { offset: 0xBDB1D, size: 0x8, addend: 0x0, symName: '___38+[Intercom logEventWithName:metaData:]_block_invoke_2', symObjAddr: 0x263C, symBinAddr: 0x699C, symSize: 0x14 }
+  - { offset: 0xBDB6C, size: 0x8, addend: 0x0, symName: '___38+[Intercom logEventWithName:metaData:]_block_invoke_4', symObjAddr: 0x2650, symBinAddr: 0x69B0, symSize: 0x18 }
+  - { offset: 0xBDBAA, size: 0x8, addend: 0x0, symName: '+[Intercom setDeviceToken:failure:]', symObjAddr: 0x2668, symBinAddr: 0x69C8, symSize: 0xC }
+  - { offset: 0xBDBF8, size: 0x8, addend: 0x0, symName: '+[Intercom setDeviceToken:success:failure:]', symObjAddr: 0x2674, symBinAddr: 0x69D4, symSize: 0xC }
+  - { offset: 0xBDC55, size: 0x8, addend: 0x0, symName: '+[Intercom isIntercomPushNotification:]', symObjAddr: 0x2680, symBinAddr: 0x69E0, symSize: 0xC }
+  - { offset: 0xBDD1D, size: 0x8, addend: 0x0, symName: '+[Intercom handleIntercomPushNotification:]', symObjAddr: 0x268C, symBinAddr: 0x69EC, symSize: 0xC8 }
+  - { offset: 0xBDD98, size: 0x8, addend: 0x0, symName: '___43+[Intercom handleIntercomPushNotification:]_block_invoke_2', symObjAddr: 0x2754, symBinAddr: 0x6AB4, symSize: 0x14 }
+  - { offset: 0xBDEB6, size: 0x8, addend: 0x0, symName: '+[Intercom handleIntercomRichPushNotificationContent:withContentHandler:]', symObjAddr: 0x2768, symBinAddr: 0x6AC8, symSize: 0x150 }
+  - { offset: 0xBDF6B, size: 0x8, addend: 0x0, symName: '___73+[Intercom handleIntercomRichPushNotificationContent:withContentHandler:]_block_invoke_2', symObjAddr: 0x28B8, symBinAddr: 0x6C18, symSize: 0x14 }
+  - { offset: 0xBDFBA, size: 0x8, addend: 0x0, symName: '+[Intercom enableLogging]', symObjAddr: 0x28CC, symBinAddr: 0x6C2C, symSize: 0xC }
+  - { offset: 0xBE060, size: 0x8, addend: 0x0, symName: '+[Intercom setNeedsStatusBarAppearanceUpdate]', symObjAddr: 0x28D8, symBinAddr: 0x6C38, symSize: 0x40 }
+  - { offset: 0xBE0B4, size: 0x8, addend: 0x0, symName: '___45+[Intercom setNeedsStatusBarAppearanceUpdate]_block_invoke_2', symObjAddr: 0x2918, symBinAddr: 0x6C78, symSize: 0xC }
+  - { offset: 0xBE16D, size: 0x8, addend: 0x0, symName: '+[Intercom setThemeOverride:]', symObjAddr: 0x2924, symBinAddr: 0x6C84, symSize: 0x90 }
+  - { offset: 0xBE1DA, size: 0x8, addend: 0x0, symName: '___29+[Intercom setThemeOverride:]_block_invoke_2', symObjAddr: 0x29B4, symBinAddr: 0x6D14, symSize: 0x14 }
+  - { offset: 0xBE2C6, size: 0x8, addend: 0x0, symName: '+[Intercom setLocationPermissionProvider:]', symObjAddr: 0x29C8, symBinAddr: 0x6D28, symSize: 0xA8 }
+  - { offset: 0xBE333, size: 0x8, addend: 0x0, symName: '___42+[Intercom setLocationPermissionProvider:]_block_invoke_2', symObjAddr: 0x2A70, symBinAddr: 0x6DD0, symSize: 0x14 }
+  - { offset: 0xBE371, size: 0x8, addend: 0x0, symName: '+[Intercom validateAuthTokens:]', symObjAddr: 0x2A84, symBinAddr: 0x6DE4, symSize: 0x8C }
+  - { offset: 0xBE3CB, size: 0x8, addend: 0x0, symName: '+[Intercom dictionaryByRemovingInvalidEntries:]', symObjAddr: 0x2B10, symBinAddr: 0x6E70, symSize: 0xBC }
+  - { offset: 0xBE425, size: 0x8, addend: 0x0, symName: '___47+[Intercom dictionaryByRemovingInvalidEntries:]_block_invoke', symObjAddr: 0x2BCC, symBinAddr: 0x6F2C, symSize: 0x84 }
+  - { offset: 0xBE4D4, size: 0x8, addend: 0x0, symName: '+[Intercom validateParameterIsStringAndNotEmpty:]', symObjAddr: 0x2C50, symBinAddr: 0x6FB0, symSize: 0xA8 }
+  - { offset: 0xBE519, size: 0x8, addend: 0x0, symName: '+[Intercom validateParameterIsDictionaryAndNotEmpty:]', symObjAddr: 0x2CF8, symBinAddr: 0x7058, symSize: 0x64 }
+  - { offset: 0xBE55E, size: 0x8, addend: 0x0, symName: '+[Intercom validateApiKey:]', symObjAddr: 0x2D5C, symBinAddr: 0x70BC, symSize: 0x78 }
+  - { offset: 0xBE5A3, size: 0x8, addend: 0x0, symName: '+[Intercom setCordovaVersion:]', symObjAddr: 0x2DD4, symBinAddr: 0x7134, symSize: 0x10 }
+  - { offset: 0xBE5E2, size: 0x8, addend: 0x0, symName: '+[Intercom setReactNativeVersion:]', symObjAddr: 0x2DE4, symBinAddr: 0x7144, symSize: 0x10 }
+  - { offset: 0xBE621, size: 0x8, addend: 0x0, symName: '+[Intercom setFlutterVersion:]', symObjAddr: 0x2DF4, symBinAddr: 0x7154, symSize: 0x10 }
+  - { offset: 0xBE660, size: 0x8, addend: 0x0, symName: '+[Intercom setUnityVersion:]', symObjAddr: 0x2E04, symBinAddr: 0x7164, symSize: 0x10 }
+  - { offset: 0xBFBE3, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE14presentContentyyAbAE0C0OFZ', symObjAddr: 0x0, symBinAddr: 0x7174, symSize: 0x54 }
+  - { offset: 0xBFD16, size: 0x8, addend: 0x0, symName: '_$sIeg_IeyB_TR', symObjAddr: 0x2F4, symBinAddr: 0x7468, symSize: 0x2C }
+  - { offset: 0xBFD2E, size: 0x8, addend: 0x0, symName: '_$ss5Error_pIegg_So7NSErrorCIeyBy_TR', symObjAddr: 0x320, symBinAddr: 0x7494, symSize: 0x4C }
+  - { offset: 0xBFD46, size: 0x8, addend: 0x0, symName: '_$sSSSgIegg_Iegg_So8NSStringCSgIeyBy_IeyBy_TR', symObjAddr: 0x718, symBinAddr: 0x788C, symSize: 0x70 }
+  - { offset: 0xBFD5E, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringCSgIeyBy_SSSgIegg_TR', symObjAddr: 0x788, symBinAddr: 0x78FC, symSize: 0x44 }
+  - { offset: 0xBFD76, size: 0x8, addend: 0x0, symName: '_$sSo30ICMHelpCenterCollectionContentCSgs5Error_pSgIeghgg_ACSo7NSErrorCSgIeyBhyy_TR', symObjAddr: 0x1188, symBinAddr: 0x82FC, symSize: 0x78 }
+  - { offset: 0xBFDA4, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5', symObjAddr: 0x19B8, symBinAddr: 0x8B2C, symSize: 0x64 }
+  - { offset: 0xBFDC3, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TQ0_', symObjAddr: 0x1A1C, symBinAddr: 0x8B90, symSize: 0x40 }
+  - { offset: 0xBFDE2, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSS_Tgq5', symObjAddr: 0x1A5C, symBinAddr: 0x8BD0, symSize: 0x64 }
+  - { offset: 0xBFE05, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSS_Tgq5', symObjAddr: 0x1AC0, symBinAddr: 0x8C34, symSize: 0xAC }
+  - { offset: 0xBFE47, size: 0x8, addend: 0x0, symName: '_$ss15ContiguousArrayV16_createNewBuffer14bufferIsUnique15minimumCapacity13growForAppendySb_SiSbtFSo8NSNumberC_Tg5', symObjAddr: 0x1B6C, symBinAddr: 0x8CE0, symSize: 0x1C }
+  - { offset: 0xBFEAC, size: 0x8, addend: 0x0, symName: '_$ss22_ContiguousArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSo8NSNumberC_Tg5', symObjAddr: 0x1B88, symBinAddr: 0x8CFC, symSize: 0x134 }
+  - { offset: 0xBFFA3, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo8NSNumberC_Ttg5', symObjAddr: 0x1CBC, symBinAddr: 0x8E30, symSize: 0x6C }
+  - { offset: 0xBFFD0, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1E4C, symBinAddr: 0x8FC0, symSize: 0x14 }
+  - { offset: 0xBFFE4, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x1E60, symBinAddr: 0x8FD4, symSize: 0x8 }
+  - { offset: 0xBFFF8, size: 0x8, addend: 0x0, symName: '_$ss6ResultOyyts5Error_pGIegg_SgWOy', symObjAddr: 0x1E68, symBinAddr: 0x8FDC, symSize: 0x10 }
+  - { offset: 0xC000C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_TA', symObjAddr: 0x1E78, symBinAddr: 0x8FEC, symSize: 0x8 }
+  - { offset: 0xC002B, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_SaySo0nO10CollectionCG_TG5TA', symObjAddr: 0x1F08, symBinAddr: 0x907C, symSize: 0x24 }
+  - { offset: 0xC005F, size: 0x8, addend: 0x0, symName: '_$sSaySo23ICMHelpCenterCollectionCGSgs5Error_pSgIegng_AdFIeggg_TRTA', symObjAddr: 0x1F2C, symBinAddr: 0x90A0, symSize: 0x30 }
+  - { offset: 0xC0093, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_So0nO17CollectionContentC_TG5TA', symObjAddr: 0x1F5C, symBinAddr: 0x90D0, symSize: 0xC }
+  - { offset: 0xC00C7, size: 0x8, addend: 0x0, symName: '_$ss6ResultOySaySo026ICMHelpCenterArticleSearchA0CGSC0bC9DataErrorLeVGIegg_AHIegn_TRTA', symObjAddr: 0x1F68, symBinAddr: 0x90DC, symSize: 0x2C }
+  - { offset: 0xC00F0, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.100, symObjAddr: 0x1F94, symBinAddr: 0x9108, symSize: 0x24 }
+  - { offset: 0xC0104, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOWOy', symObjAddr: 0x1FE0, symBinAddr: 0x9130, symSize: 0x1C }
+  - { offset: 0xC0118, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwxx', symObjAddr: 0x1FFC, symBinAddr: 0x914C, symSize: 0x10 }
+  - { offset: 0xC012C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOWOe', symObjAddr: 0x200C, symBinAddr: 0x915C, symSize: 0x1C }
+  - { offset: 0xC0140, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwca', symObjAddr: 0x2070, symBinAddr: 0x91C0, symSize: 0x54 }
+  - { offset: 0xC0154, size: 0x8, addend: 0x0, symName: ___swift_memcpy17_8, symObjAddr: 0x20C4, symBinAddr: 0x9214, symSize: 0x14 }
+  - { offset: 0xC0168, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwta', symObjAddr: 0x20D8, symBinAddr: 0x9228, symSize: 0x44 }
+  - { offset: 0xC017C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwet', symObjAddr: 0x211C, symBinAddr: 0x926C, symSize: 0x48 }
+  - { offset: 0xC0190, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwst', symObjAddr: 0x2164, symBinAddr: 0x92B4, symSize: 0x44 }
+  - { offset: 0xC01A4, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwug', symObjAddr: 0x21A8, symBinAddr: 0x92F8, symSize: 0x8 }
+  - { offset: 0xC01B8, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwup', symObjAddr: 0x21B0, symBinAddr: 0x9300, symSize: 0x4 }
+  - { offset: 0xC01CC, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOwui', symObjAddr: 0x21B4, symBinAddr: 0x9304, symSize: 0x8 }
+  - { offset: 0xC01E0, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE7ContentOMa', symObjAddr: 0x21BC, symBinAddr: 0x930C, symSize: 0x10 }
+  - { offset: 0xC01F4, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSQWb', symObjAddr: 0x21E0, symBinAddr: 0x9330, symSize: 0x2C }
+  - { offset: 0xC0208, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAC06CustomH0PWb', symObjAddr: 0x2278, symBinAddr: 0x93C8, symSize: 0x2C }
+  - { offset: 0xC021C, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAC021_ObjectiveCBridgeableD0PWb', symObjAddr: 0x22A4, symBinAddr: 0x93F4, symSize: 0x2C }
+  - { offset: 0xC0230, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCSHWb', symObjAddr: 0x22D0, symBinAddr: 0x9420, symSize: 0x2C }
+  - { offset: 0xC0244, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_AC01_dI8ProtocolPWT', symObjAddr: 0x22FC, symBinAddr: 0x944C, symSize: 0x2C }
+  - { offset: 0xC0258, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_SYWT', symObjAddr: 0x2380, symBinAddr: 0x94D0, symSize: 0x2C }
+  - { offset: 0xC026C, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_8RawValueSYs17FixedWidthIntegerPWT', symObjAddr: 0x23AC, symBinAddr: 0x94FC, symSize: 0x4 }
+  - { offset: 0xC0280, size: 0x8, addend: 0x0, symName: '_$sS2is17FixedWidthIntegersWl', symObjAddr: 0x23B0, symBinAddr: 0x9500, symSize: 0x40 }
+  - { offset: 0xC0294, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorV10Foundation01_D12CodeProtocolSCSQWb', symObjAddr: 0x23F0, symBinAddr: 0x9540, symSize: 0x2C }
+  - { offset: 0xC02A8, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorV10Foundation01_D12CodeProtocolSC01_D4TypeAcDP_AC21_BridgedStoredNSErrorPWT', symObjAddr: 0x241C, symBinAddr: 0x956C, symSize: 0x2C }
+  - { offset: 0xC02D2, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_ypTt0gq5Tf4g_n', symObjAddr: 0x2448, symBinAddr: 0x9598, symSize: 0x104 }
+  - { offset: 0xC033C, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0x2560, symBinAddr: 0x96B0, symSize: 0x50 }
+  - { offset: 0xC0350, size: 0x8, addend: 0x0, symName: '_$sypWOc', symObjAddr: 0x25B0, symBinAddr: 0x9700, symSize: 0x3C }
+  - { offset: 0xC0364, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.110, symObjAddr: 0x262C, symBinAddr: 0x977C, symSize: 0x34 }
+  - { offset: 0xC0378, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TA', symObjAddr: 0x2660, symBinAddr: 0x97B0, symSize: 0x8C }
+  - { offset: 0xC038C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TATQ0_', symObjAddr: 0x26EC, symBinAddr: 0x983C, symSize: 0x3C }
+  - { offset: 0xC03A0, size: 0x8, addend: 0x0, symName: '_$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA', symObjAddr: 0x2728, symBinAddr: 0x9878, symSize: 0x70 }
+  - { offset: 0xC03B4, size: 0x8, addend: 0x0, symName: '_$sScPSgWOh', symObjAddr: 0x27D4, symBinAddr: 0x98E8, symSize: 0x48 }
+  - { offset: 0xC03C8, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.120, symObjAddr: 0x281C, symBinAddr: 0x9930, symSize: 0x24 }
+  - { offset: 0xC03DC, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringCSgIeyBy_SSSgIegg_TRTA', symObjAddr: 0x2840, symBinAddr: 0x9954, symSize: 0x8 }
+  - { offset: 0xC05D0, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSQSCSQ2eeoiySbx_xtFZTW', symObjAddr: 0x19A4, symBinAddr: 0x8B18, symSize: 0x14 }
+  - { offset: 0xC0729, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE24suppressProactiveContentyySaySo0acD4TypeVGFZ', symObjAddr: 0x54, symBinAddr: 0x71C8, symSize: 0x12C }
+  - { offset: 0xC0A4B, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE21loginUnidentifiedUser10completionyys6ResultOyyts5Error_pGcSg_tFZ', symObjAddr: 0x180, symBinAddr: 0x72F4, symSize: 0x174 }
+  - { offset: 0xC0ABB, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE9loginUser4with10completionySo17ICMUserAttributesC_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0x36C, symBinAddr: 0x74E0, symSize: 0x184 }
+  - { offset: 0xC0B3B, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE10updateUser4with10completionySo17ICMUserAttributesC_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0x4F0, symBinAddr: 0x7664, symSize: 0x184 }
+  - { offset: 0xC0BC7, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryyyySSSgccFZ', symObjAddr: 0x674, symBinAddr: 0x77E8, symSize: 0xA4 }
+  - { offset: 0xC0C04, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZ', symObjAddr: 0x7CC, symBinAddr: 0x7940, symSize: 0xC4 }
+  - { offset: 0xC0C34, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_', symObjAddr: 0x890, symBinAddr: 0x7A04, symSize: 0x20C }
+  - { offset: 0xC0C7C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_', symObjAddr: 0xA9C, symBinAddr: 0x7C10, symSize: 0x80 }
+  - { offset: 0xC0CAF, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TQ0_', symObjAddr: 0xB1C, symBinAddr: 0x7C90, symSize: 0x84 }
+  - { offset: 0xC0CF3, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE18setUserJwtProvideryySSSgyYaScMYccFZyyADccfU_yyYacfU_TY1_', symObjAddr: 0xBA0, symBinAddr: 0x7D14, symSize: 0x54 }
+  - { offset: 0xC0D8B, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE13setAuthTokens_10completionySDyS2SG_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0xBF4, symBinAddr: 0x7D68, symSize: 0x1A4 }
+  - { offset: 0xC0EF3, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE14setDeviceToken_10completiony10Foundation4DataV_ys6ResultOyyts5Error_pGcSgtFZ', symObjAddr: 0xD98, symBinAddr: 0x7F0C, symSize: 0x198 }
+  - { offset: 0xC0FAF, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE26fetchHelpCenterCollections10completionyys6ResultOySaySo07ICMHelpD10CollectionCGSC0hD9DataErrorLeVGc_tFZ', symObjAddr: 0xF30, symBinAddr: 0x80A4, symSize: 0x10C }
+  - { offset: 0xC103C, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE25fetchHelpCenterCollection_10completionySS_ys6ResultOySo07ICMHelpdE7ContentCSC0hD9DataErrorLeVGctFZ', symObjAddr: 0x1050, symBinAddr: 0x81C4, symSize: 0x138 }
+  - { offset: 0xC10D9, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE16searchHelpCenter_10completionySS_ys6ResultOySaySo07ICMHelpd13ArticleSearchF0CGSC0gD9DataErrorLeVGctFZ', symObjAddr: 0x1200, symBinAddr: 0x8374, symSize: 0x138 }
+  - { offset: 0xC1141, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE17getResultCallback33_A0CA738D2728B62EAC2FEB756751BB9CLL10completionyxSg_s5Error_pSgtcys0C0OyxSC017ICMHelpCenterDataM0LeVGc_tlFZyAF_AHtcfU_So0nO17CollectionContentC_Tg5', symObjAddr: 0x13D8, symBinAddr: 0x854C, symSize: 0x158 }
+  - { offset: 0xC11C7, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAcDP03_nsD0So0H0CvgTW', symObjAddr: 0x1698, symBinAddr: 0x880C, symSize: 0x8 }
+  - { offset: 0xC11E6, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation21_BridgedStoredNSErrorSCAcDP03_nsD0xSo0H0C_tcfCTW', symObjAddr: 0x16A0, symBinAddr: 0x8814, symSize: 0x8 }
+  - { offset: 0xC11FA, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP7_domainSSvgTW', symObjAddr: 0x16A8, symBinAddr: 0x881C, symSize: 0x40 }
+  - { offset: 0xC120E, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP5_codeSivgTW', symObjAddr: 0x16E8, symBinAddr: 0x885C, symSize: 0x40 }
+  - { offset: 0xC1222, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP9_userInfoyXlSgvgTW', symObjAddr: 0x1728, symBinAddr: 0x889C, symSize: 0x4 }
+  - { offset: 0xC1236, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVs0D0SCsACP19_getEmbeddedNSErroryXlSgyFTW', symObjAddr: 0x172C, symBinAddr: 0x88A0, symSize: 0x40 }
+  - { offset: 0xC125C, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP11errorDomainSSvgZTW', symObjAddr: 0x176C, symBinAddr: 0x88E0, symSize: 0x10 }
+  - { offset: 0xC1274, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP11errorDomainSSvgZTW', symObjAddr: 0x176C, symBinAddr: 0x88E0, symSize: 0x10 }
+  - { offset: 0xC1285, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP9errorCodeSivgTW', symObjAddr: 0x177C, symBinAddr: 0x88F0, symSize: 0x40 }
+  - { offset: 0xC1299, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation13CustomNSErrorSCAcDP13errorUserInfoSDySSypGvgTW', symObjAddr: 0x17BC, symBinAddr: 0x8930, symSize: 0x40 }
+  - { offset: 0xC12AD, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeV10Foundation021_ObjectiveCBridgeableD0SCAcDP15_bridgedNSErrorxSgSo0I0Ch_tcfCTW', symObjAddr: 0x17FC, symBinAddr: 0x8970, symSize: 0x68 }
+  - { offset: 0xC12C8, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH9hashValueSivgTW', symObjAddr: 0x1864, symBinAddr: 0x89D8, symSize: 0x20 }
+  - { offset: 0xC12F1, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH4hash4intoys6HasherVz_tFTW', symObjAddr: 0x1884, symBinAddr: 0x89F8, symSize: 0x50 }
+  - { offset: 0xC130C, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSHSCSH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0x18D4, symBinAddr: 0x8A48, symSize: 0x5C }
+  - { offset: 0xC1340, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSYSCSY8rawValuexSg03RawF0Qz_tcfCTW', symObjAddr: 0x1930, symBinAddr: 0x8AA4, symSize: 0x10 }
+  - { offset: 0xC1354, size: 0x8, addend: 0x0, symName: '_$sSo22ICMHelpCenterDataErrorVSYSCSY8rawValue03RawF0QzvgTW', symObjAddr: 0x1940, symBinAddr: 0x8AB4, symSize: 0xC }
+  - { offset: 0xC1368, size: 0x8, addend: 0x0, symName: '_$sSC22ICMHelpCenterDataErrorLeVSQSCSQ2eeoiySbx_xtFZTW', symObjAddr: 0x194C, symBinAddr: 0x8AC0, symSize: 0x58 }
+  - { offset: 0xC13AA, size: 0x8, addend: 0x0, symName: '_$sSo8IntercomCAAE03getA7Content33_A0CA738D2728B62EAC2FEB756751BB9CLL4fromSo0aC0CAbAE0C0O_tFZTf4nd_n', symObjAddr: 0x1D28, symBinAddr: 0x8E9C, symSize: 0x118 }
+  - { offset: 0xC1626, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCfD', symObjAddr: 0x0, symBinAddr: 0x9A34, symSize: 0x10 }
+  - { offset: 0xC1668, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCMa', symObjAddr: 0x10, symBinAddr: 0x9A44, symSize: 0x20 }
+  - { offset: 0xC1688, size: 0x8, addend: 0x0, symName: '_$s8Intercom19ResourceBundleClass33_6DD8664164A15D9553F36F93B771C435LLCfD', symObjAddr: 0x0, symBinAddr: 0x9A34, symSize: 0x10 }
 ...

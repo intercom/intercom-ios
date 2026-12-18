@@ -190,6 +190,8 @@
 "more_actions" = "その他のアクション";
 "multiple_articles" = "{total_articles}件の記事";
 "multiple_collections" = "{total_collection} collections";
+"multiselect_pick_limit" = "オプションは最大{max}件まで選択できます";
+"multiselect_selected_count" = "{count}件が選択されました";
 "name_and_1_other" = "{name}と他1名";
 "name_and_x_others" = "{name}と他{count}名";
 "navigation_back" = "戻る";

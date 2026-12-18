@@ -190,6 +190,8 @@
 "more_actions" = "المزيد من الإجراءات";
 "multiple_articles" = "{total_articles} مقالات";
 "multiple_collections" = "{total_collection} مجموعات";
+"multiselect_pick_limit" = "يمكنك تحديد ما يصل إلى {max} من الخيارات";
+"multiselect_selected_count" = "تم تحديد {count}";
 "name_and_1_other" = "{name} وشخص آخر";
 "name_and_x_others" = "{name} و{count} آخرين";
 "navigation_back" = "رجوع";

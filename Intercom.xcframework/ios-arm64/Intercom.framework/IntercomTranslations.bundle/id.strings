@@ -190,6 +190,8 @@
 "more_actions" = "Tindakan lainnya";
 "multiple_articles" = "{total_articles} Artikel";
 "multiple_collections" = "{total_collection} collections";
+"multiselect_pick_limit" = "Anda dapat memilih hingga {max} opsi";
+"multiselect_selected_count" = "{count} dipilih";
 "name_and_1_other" = "{name} dan 1 lagi";
 "name_and_x_others" = "{name} dan {count} lagi";
 "navigation_back" = "Kembali";

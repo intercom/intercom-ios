@@ -190,6 +190,8 @@
 "more_actions" = "更多動作";
 "multiple_articles" = "{total_articles} 篇文章";
 "multiple_collections" = "{total_collection} 個系列";
+"multiselect_pick_limit" = "您最多可以選擇{max}個選項";
+"multiselect_selected_count" = "已選取 {count} 個";
 "name_and_1_other" = "{name} 和另外 1 人";
 "name_and_x_others" = "{name} 和另外 {count} 人";
 "navigation_back" = "返回";

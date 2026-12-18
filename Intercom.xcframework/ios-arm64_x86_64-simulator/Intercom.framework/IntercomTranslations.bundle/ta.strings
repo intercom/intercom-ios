@@ -190,6 +190,8 @@
 "more_actions" = "மேலும் செயல்கள்";
 "multiple_articles" = "{total_articles} கட்டுரைகள்";
 "multiple_collections" = "{total_collection} தொகுப்புகள்";
+"multiselect_pick_limit" = "நீங்க்ல் {max} வரையான விருப்பங்களைத் தேர்ந்தெடுக்கலாம்";
+"multiselect_selected_count" = "{count} தேர்ந்தெடுக்கப்பட்டன";
 "name_and_1_other" = "{name} மற்றும் வேறு 1 நபர்";
 "name_and_x_others" = "{name} மற்றும் {count} பேர்";
 "navigation_back" = "பின்செல்";

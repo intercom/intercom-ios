@@ -190,6 +190,8 @@
 "more_actions" = "اقدامات بیشتر";
 "multiple_articles" = "{total_articles} مقاله";
 "multiple_collections" = "{total_collection} مجموعه";
+"multiselect_pick_limit" = "می‌توانید حداکثر {max} گزینه را انتخاب کنید";
+"multiselect_selected_count" = "{count} مورد انتخاب‌شده";
 "name_and_1_other" = "{name} و 1 دیگر";
 "name_and_x_others" = "{name} و {count} نفر دیگر";
 "navigation_back" = "بازگشت";

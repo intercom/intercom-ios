@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Intercom",
-            url: "https://github.com/intercom/intercom-ios/releases/download/19.14.0/Intercom.xcframework.zip",
-            checksum: "e74333d0fa9f8b329b1aaf64b9acf98c83fa20690910d787f4365a8619f2f601"
+            url: "https://github.com/intercom/intercom-ios/releases/download/19.14.1/Intercom.xcframework.zip",
+            checksum: "5a208475dee20d46fb86654f9c8e0a3181c24abea10ba549f8ac99bf1d3d1b5c"
         )
     ]
 )

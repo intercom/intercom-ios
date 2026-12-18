@@ -190,6 +190,8 @@
 "more_actions" = "Lisää toimintoja";
 "multiple_articles" = "{total_articles} artikkelia";
 "multiple_collections" = "{total_collection} kokoelmaa";
+"multiselect_pick_limit" = "Voit valita enintään {max} vaihtoehtoa";
+"multiselect_selected_count" = "{count} valittu";
 "name_and_1_other" = "{name} ja 1 muu";
 "name_and_x_others" = "{name} ja {count} muuta";
 "navigation_back" = "Takaisin";

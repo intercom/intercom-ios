@@ -190,6 +190,8 @@
 "more_actions" = "Ulteriori azioni";
 "multiple_articles" = "{total_articles} articoli";
 "multiple_collections" = "{total_collection} collezioni";
+"multiselect_pick_limit" = "Può selezionare fino a {max} opzioni";
+"multiselect_selected_count" = "{count} selezionati";
 "name_and_1_other" = "{name} e 1 altro";
 "name_and_x_others" = "{name} e altri {count}";
 "navigation_back" = "Indietro";

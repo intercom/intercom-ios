@@ -190,6 +190,8 @@
 "more_actions" = "Бусад үйлдэл";
 "multiple_articles" = "{total_articles} Нийтлэл";
 "multiple_collections" = "{total_collection} collections";
+"multiselect_pick_limit" = "{max} хүртэлх сонголт хийх боломжтой";
+"multiselect_selected_count" = "{count} сонгосон";
 "name_and_1_other" = "{name} болон бусад 1";
 "name_and_x_others" = "{name} болон бусад {count}";
 "navigation_back" = "Буцах";
