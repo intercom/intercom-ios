@@ -1,3 +1,11 @@
+## 19.14.2
+###### Release Date: 24-12-2026
+
+### 🐛 Bug Fixes
+* Fixed a crash that could occur when multiple Intercom API responses arrived at the same time.
+* Fixed an issue where the "Did this answer your question?" reactions may not appear under an article.
+* Fixed an issue where the article reactions and question text could be cut off at large text sizes.
+
 ## 19.14.1
 ###### Release Date: 18-12-2026
 
